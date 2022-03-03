@@ -1,3 +1,3 @@
-Welcome to the 3DPass wiki!
+Welcome to 3DPass wiki!
 
 
