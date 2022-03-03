@@ -18,7 +18,7 @@ In order to create a new block after “climbing” over the step and get reward
 Note that neither of these rules touches the objects submitted not in the reason of getting
 mining rewards. 
 
-So, miners have to strict these rules but the other users don’t. They might submit any objects they want, of course, being charged 3DP coins for the validation service.  
+So, miners have to strict these rules, but the other users don’t. They might submit any objects they want, of course, being charged 3DP coins for the validation service.  
 
 Ones new block is produced it’s getting waited for confirmations from validators. The
 block reaches maturity according to GRANDPA protocol.
