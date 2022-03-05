@@ -9,8 +9,8 @@ Watch [this explainer video](https://youtu.be/zbuDLB_NMOI)
 Compare: 
 
 # NFT
-One original 3D object - many digital assets (copies of its photos and models signed by a signature without any control)
+One original 3D object - **many digital assets** (copies of its photos and models signed by a signature without any control)
 
 # Stable identity HASH ID 
-One original 3D object - only one digital asset (copy protection ensures by 3D object recognition algorithm)
+One original 3D object - **one digital asset** (copy protection ensures by 3D object recognition algorithm)
 
