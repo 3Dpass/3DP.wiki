@@ -1,4 +1,4 @@
-It's not a secret, that conventional NFTs and smart-contracts are useless, because they lack identity. They are just "hanging up in the air" not being tethered to anything we use in life, since NFT is just a signature of a file. However, value is something what's inside of the file but not the file itself.
+It's not a secret, that conventional NFTs and smart-contracts are useless, because they lack identity. They are just "hanging up in the air" not being tethered to anything we use in life, since NFT is just a signature of a file. However, value is something what's inside of the file, but not the file itself.
 
 Every 3D object, transformed by 3DPass, has its own unique and stable identity called HASH ID, the object might be recognized by. The main idea of 3DPass is to make it possible for people to use real 3D thongs in digital within useful smart-contracts and deals and to take all the advantages from that. For example, you can tokenize a diamond and mint digital carats backed by which.
 
