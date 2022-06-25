@@ -15,8 +15,6 @@ Here is the rules:
 
 4. There is a difficulty adjustment dynamic rule which serves to maintain the network velosity around the block target time 60 sec/block in average. Because of the network hashrate volatility we have to be able to make the mining issue harder and easier to solve in order to ensure the certain amount of blocks to be produced for the aggregation period (1 min, 1 hour, 1 day, 1 week, etc). 
 
-Note that neither of the rules above touches the objects submitted not in the reason of getting mining rewards. So, miners have to strict the rules but the other users don’t. They might submit any objects they want, of course, being charged 3DP for the authenticity validation service provided by miners while they're constructing a new block. So, they have all the authority at the moment to validate either the object just mined and the users' commercial ones.
-
 Once new block is produced, it’s getting waited to be chosen as a parent block for the next new block. The block reaches maturity after 100 confirmations (100 blocks built on top) and gets finalized according to [GRANDPA](https://polkadot.network/blog/polkadot-consensus-part-2-grandpa/) protocol.
 
 Learn more about [new block production in Proof of Scan](https://3dpass.org/proof_of_scan.html#new_block_rules)
