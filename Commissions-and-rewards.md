@@ -3,10 +3,10 @@
 Miners put efforts to find a 3D object shape corresponding the rules govern whether or not a new block would be rewarded by the network. These are two rules of rewards
 calculation: 
 1. Starting from the block going after the genesis, mining rewards amount is established as 500 3DP per block, 
-2. Every 243000 blocks, simultaneously to the difficulty step up occasion, the amount of mining reward gets diminished dividing by 1.2.  
+2. Every 243000 blocks the amount of mining rewards get diminished dividing by 1.2.  
 
 
-Given the fact that the network speed is 60 sec/block, thus each difficulty step of 243000 blocs would approximately take about 338 days. 
+Given the fact that the network speed is 60 sec/block, thus each difficulty step of 243000 blocs would approximately take about 169 days. 
 
 # Validation service fee
 
