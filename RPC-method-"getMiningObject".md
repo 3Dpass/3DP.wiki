@@ -16,7 +16,7 @@ The output contains parameter `"result"`, which is a 3D model in obj format with
 ```bash
 {"jsonrpc":"2.0","result":"o \nv 0.09 0.83 0.04\nv 0.08 0.83 0.09\nv 0.06 0.83 0.13\nv 0.04 0.83 0.17\nv 0.01 0.83 0.2\nv -0.02 0.83 0.22\nv -0.05 0.84 0.22\nv -0.08 0.85 0.23\nv -0.09 0.86 0.22\n...","id":1}
 ```
-In order to format it into regular obj all you need to do is to cut off all `\n`.
+In order to format it into regular obj all you need to do is to cut off all `\n`. 
 
 ```bash
 o 
@@ -31,4 +31,5 @@ v -0.08 0.85 0.23
 v -0.09 0.86 0.22
 ...
 ```
+You can save it as object.obj file to preview on web pages and viewer apps. 
 
