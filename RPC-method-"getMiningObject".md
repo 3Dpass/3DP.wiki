@@ -11,4 +11,4 @@ curl -H "Content-Type: application/json" -d
 
 Where `0x1e76d5f98d8a6047e6a2a7c999dd362cc62b3413b602c857917f3913e69b7c7e` is the block hash
 
-The output is a 3D model in obj format. 
+The output is a 3D model in obj format with `\n` added at the tail of each line. In order to format it into regular obj all you need to do is to cut off all `\n`.
