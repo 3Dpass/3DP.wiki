@@ -11,4 +11,24 @@ curl -H "Content-Type: application/json" -d
 
 Where `0x1e76d5f98d8a6047e6a2a7c999dd362cc62b3413b602c857917f3913e69b7c7e` is the block hash
 
-The output is a 3D model in obj format with `\n` added at the tail of each line. In order to format it into regular obj all you need to do is to cut off all `\n`.
+The output contains parameter `"result"`, which is a 3D model in obj format with `\n` added at the tail of each line. 
+
+```bash
+{"jsonrpc":"2.0","result":"o \nv 0.09 0.83 0.04\nv 0.08 0.83 0.09\nv 0.06 0.83 0.13\nv 0.04 0.83 0.17\nv 0.01 0.83 0.2\nv -0.02 0.83 0.22\nv -0.05 0.84 0.22\nv -0.08 0.85 0.23\nv -0.09 0.86 0.22\n...","id":1}
+```
+In order to format it into regular obj all you need to do is to cut off all `\n`.
+
+```bash
+o 
+v 0.09 0.83 0.04
+v 0.08 0.83 0.09
+v 0.06 0.83 0.13
+v 0.04 0.83 0.17
+v 0.01 0.83 0.2
+v -0.02 0.83 0.22
+v -0.05 0.84 0.22
+v -0.08 0.85 0.23
+v -0.09 0.86 0.22
+...
+```
+
