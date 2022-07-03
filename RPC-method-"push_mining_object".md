@@ -1,4 +1,4 @@
-This method is being used by miner for pushing mining 3D objects to the Node in hope of getting lucky to guess the one rewarded. 
+This method is being used by miner for pushing mining 3D objects to the Node in hope of getting lucky to guess the rewarded one. 100 Kb is the max weight for the object allowed.  
 
 ```bash
 curl -H "Content-Type: application/json" -d 
