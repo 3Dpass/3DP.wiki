@@ -28,7 +28,7 @@ This will start the syncing process with 3DPass network.
 ## Run the Node: 
 
 ```shell
-./target/release/poscan-consensus --base-path ~/3dp-chain/ --chain=testnetSpecRaw.json --name "DigitalOcean 10 USD droplet ftw" --rpc-cors all --unsafe-ws-external --unsafe-rpc-external
+./target/release/poscan-consensus --base-path ~/3dp-chain/ --chain=mainnetSpecRaw.json --name "DigitalOcean 10 USD droplet ftw" --rpc-cors all --unsafe-ws-external --unsafe-rpc-external
 ```
 
 The `--rpc-cors` mode needs to be set to all so that all external connections are allowed. You can also specify ports using this flags: `--ws-port 9945` and `--rpc-port 9934`
