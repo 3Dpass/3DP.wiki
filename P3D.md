@@ -1,6 +1,6 @@
 P3D is the native token of the 3DPass network in a similar way that BTC is the native token of Bitcoin or Ether is the native token of the Ethereum blockchain.
 
-The smallest indivisible unit of account in 3DPass is Crumb. 3DPass tokens (P3D) are equal to 1e12 Crumb (In Substrate it's called Plank). 
+The smallest indivisible unit of account in 3DPass is Crumb. 3DPass tokens (P3D) are equal to 1e12 Crumb. 
 
 - Crumb: 0.000000000001
 - MicroP3D (uP3D): 0.000001000000
