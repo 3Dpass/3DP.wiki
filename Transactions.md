@@ -66,3 +66,12 @@ Signing:
 ```
 yarn run:signer sign --account <from-account-ss58> --seed <seed> --type <sr25519|ed25519> <payload>
 ```
+
+For example, let's send 0.5 P3D from
+d1GLtigmE1nf4ZH89fTQCm88qkFMmwjqWHihxsHq8kFkpBU9N
+to 
+d1EJvnsCUTYL6ZLrj2Sih8Xaryf7f82R7jh9gvpqan6WUq4Ly
+
+```
+yarn run:signer submit --account d1GLtigmE1nf4ZH89fTQCm88qkFMmwjqWHihxsHq8kFkpBU9N --ws ws://127.0.0.1:9944 balances.transferKeepAlive d1EJvnsCUTYL6ZLrj2Sih8Xaryf7f82R7jh9gvpqan6WUq4Ly 500000000000
+``` 
