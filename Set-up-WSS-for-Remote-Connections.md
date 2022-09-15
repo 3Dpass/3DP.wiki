@@ -110,5 +110,5 @@ If you used the self-signed certificate approach, modern browsers will not let y
 Every websocket connection bootstraps itself with `https` first, so to allow the certificate, visit the IP of your machine in the browser prefixed with `https`, like so: `https://MY_IP`. This should produce a "Not private" warning which you can skip by going to "Advanced" and the clicking on "Proceed to Site". You have now whitelisted this IP and its self-signed certificate for connecting.
 
 # Connecting to the node
-In order to test your brandnew websocket open the [wallet](https://wallet.3dpass.org/) and put in the Settings `wss://MY_IP:PORT`. You can also delegate a domain name and use it like this`wss://MY_DOMAIN.COM`
+In order to test your brandnew websocket open the [wallet](https://wallet.3dpass.org/) and put in the Settings `wss://MY_IP:PORT`. You can also delegate a domain name and use it like this `wss://MY_DOMAIN.COM`
 
