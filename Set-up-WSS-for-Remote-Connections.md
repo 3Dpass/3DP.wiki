@@ -20,7 +20,7 @@ source $HOME/.cargo/env
 rustup update nightly
 rustup target add wasm32-unknown-unknown --toolchain nightly
 sudo apt-get install -y libclang-dev libssl-dev clang
-cargo build --bin poscan-consensus --release
+cargo build --release
 ```
 
 This will start the syncing process with 3DPass network. 
