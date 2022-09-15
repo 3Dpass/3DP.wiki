@@ -57,4 +57,10 @@ Use the RPC endpoint `chain_subscribeFinalizedHeads` to subscribe to a stream of
   },
 };
 ```
+## Polkadot-JS RPC examples: 
+- [Simple connect](https://polkadot.js.org/docs/api/examples/promise/simple-connect/)
+- [Listen to new blocks](https://polkadot.js.org/docs/api/examples/promise/listen-to-blocks)
+- [Listen to balance changes](https://polkadot.js.org/docs/api/examples/promise/listen-to-balance-change/)
+- [Read storage](https://polkadot.js.org/docs/api/examples/promise/read-storage)
+- [Read storage at a specific blockhash](https://polkadot.js.org/docs/api/examples/promise/read-storage-at)
 
