@@ -33,3 +33,28 @@ Some return values may not appear meaningful at first glance. 3DPass uses [SCALE
 ## Tracking the Chain Head
 
 Use the RPC endpoint `chain_subscribeFinalizedHeads` to subscribe to a stream of hashes of finalized headers, or `chain_FinalizedHeads` to fetch the latest hash of the finalized header. Use `chain_getBlock` to get the block associated with a given hash. `chain_getBlock` only accepts block hashes, so if you need to query intermediate blocks, use `chain_getBlockHash` to get the block hash from a block number.
+
+## 3DPass types
+```
+{
+  AccountInfo: "AccountInfoWithTripleRefCount",
+  Address: "AccountId",
+  LookupSource: "AccountId",
+  Weight: "u32",
+  Difficulty: "u256",
+  DifficultyAndTimestamp: {
+    difficulty: "Difficulty",
+    timestamp: "u64",
+  },
+  LockParameters: {
+    period: "u16",
+    divide: "u16",
+  },
+  StorageVersion: {
+    _enum: ["V0", "V1"],
+    V0: "u8",
+    V1: "u8",
+  },
+};
+```
+
