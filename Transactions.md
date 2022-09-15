@@ -61,3 +61,8 @@ This example will use the `signer submit` command, which will create and submit 
 ```
 yarn run:signer <submit|sendOffline> --account <from-account-ss58> --ws <endpoint> <module.method> [param1] [...] [paramX]
 ```
+Signing:
+
+```
+yarn run:signer sign --account <from-account-ss58> --seed <seed> --type <sr25519|ed25519> <payload>
+```
