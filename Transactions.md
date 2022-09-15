@@ -1,6 +1,6 @@
 In this tutorial we will skim through the transaction format in 3DPass and how to create, sign, and broadcast transactions. Like the other pages in this guide, this page demonstrates some of the available tools. Always refer to each tool's documentation when integrating.
 
-Summary
+**Summary**
 
 Once you have all the necessary information, you will need to:
 
@@ -51,3 +51,13 @@ Before being submitted, transactions are serialized. Serialized transactions are
 ** 3DPass supports sr25519, ed25519, and ECDSA as signing schemes.
 
 The metadata provides you with all of the information required to know how to construct the serialized call data specific to your transaction. You can read more about the metadata, its format and how to get it in the [Substrate documentation](https://docs.substrate.io/reference/command-line-tools/subxt/#metadata).
+
+## Polkadot-JS Tools
+
+[Polkadot-JS Tools](https://github.com/polkadot-js/tools) contains a set of command line tools for interacting with a Substrate client, including one called "Signer CLI" to create, sign, and broadcast transactions.
+
+This example will use the `signer submit` command, which will create and submit the transaction. The signer `sendOffline` command has the exact same API, but will not broadcast the transaction. `submit` and `sendOffline` must be connected to a node to fetch the current metadata and construct a valid transaction. Their API has the format:
+
+```
+yarn run:signer <submit|sendOffline> --account <from-account-ss58> --ws <endpoint> <module.method> [param1] [...] [paramX]
+```
