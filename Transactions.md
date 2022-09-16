@@ -39,7 +39,7 @@ Before being submitted, transactions are serialized. Serialized transactions are
 - 32 bytes: Block hash serving as the era reference. If the transaction is immortal, then this would be the genesis hash.
 - If there is a signature:
   1. a SCALE encoded `sp_runtime::MultiAddress::Id<AccountId32, u32>` indicating the signer(s) of the transaction.
-  2.a SCALE encoded `sp_runtime::MultiSignature::{SigningScheme}` with the signature **.
+  2. a SCALE encoded `sp_runtime::MultiSignature::{SigningScheme}` with the signature **.
   3. Compact encoded `u32` with the nonce.
   4. Compact encoded `u128` with the tip paid to the block producer.
   5. a SCALE encoded `sp_runtime::traits::SignedExtension<Vec<Text>>` with the additional data and logic associated with this transaction.
