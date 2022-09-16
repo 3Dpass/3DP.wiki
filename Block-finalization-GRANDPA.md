@@ -5,3 +5,5 @@ The block Author produced a correct block takes the authority to vote for the be
 ## Blocks finalized
 Usually, Best Block Finalized is not fallen the Best Block farther than 2 blocks behind. However, block production (mining) doesn't depend on finalization, and sometimes it might not be the case. Notice, the only blocks finalized should be considered 100% reliable. 
 
+There is a probability for blocks produced but not yet finalized to get in the fork once the best chain is restructured. 
+
