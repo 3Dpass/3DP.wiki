@@ -12,8 +12,9 @@ Substrate API Sidecar is using the Polkadot-JS RPC to provide separately runnabl
 As most of the nodes based on Substrate, 3DPass Node exposes HTTP and WS endpoints for RPC connections. The default ports are 9933 for HTTP and 9944 for WS.
 
 Public RPC API endpoints: 
-- wss://rpc.3dpass.org
-- wss://rpc2.3dpass.org
+- `wss://rpc.3dpass.org`
+- `wss://rpc2.3dpass.org`
+- `wss://127.0.0.1:9944` for local connections
 
 In order to get a list of all RPC methods available, the node has an RPC endpoint called `rpc_methods`.
 
