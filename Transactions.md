@@ -83,4 +83,4 @@ Save the output and bring it to the machine that you will broadcast from, enter 
 
 ### 3DPass web wallet examples
 3DPass [web wallet](https://github.com/3Dpass/wallet) uses Polkadot-JS RPC. Follow the code examples down below as a reference to its exact implementation:
-- [Send funds dialog](https://github.com/3Dpass/wallet/blob/main/app/components/dialogs/DialogSendFunds.tsx)
+- [Send funds](https://github.com/3Dpass/wallet/blob/main/app/components/dialogs/DialogSendFunds.tsx)
