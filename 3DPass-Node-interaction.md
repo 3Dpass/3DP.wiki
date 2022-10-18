@@ -66,5 +66,5 @@ Use the RPC endpoint `chain_subscribeFinalizedHeads` to subscribe to a stream of
 
 ## 3DPass web wallet examples
 3DPass [web wallet](https://github.com/3Dpass/wallet) uses Polkadot-JS. Follow the code examples down below as a reference to its exact implementation:
-- [The network state](https://github.com/3Dpass/wallet/blob/main/app/components/NetworkState.client.tsx#L35)  - here we retrieve total issuance amount, best block number etc.
- 
+- [The network state](https://github.com/3Dpass/wallet/blob/main/app/components/NetworkState.client.tsx#L35)  - here we retrieve total issuance amount, best block number, best block finalized, etc.
+- [Account balance](https://github.com/3Dpass/wallet/blob/main/app/components/wallet/Account.client.tsx#L46)
