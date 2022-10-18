@@ -15,7 +15,14 @@ For example, to generate mainnet account you need to specify both the type and t
 
 Use these [guidelines](https://polkadot.js.org/docs/keyring/start/create) to create addresses and keys using @polkadot/keyring 
 
-## Terminal commands
+## 3DPass web wallet examples
+3DPass [web wallet](https://github.com/3Dpass/wallet) uses @polkadot/keyring. Follow the code examples down below as a reference to its exact implementation:
+- [Dependencies](https://github.com/3Dpass/wallet/blob/main/package.json)
+- [Generate address](https://github.com/3Dpass/wallet/blob/main/app/components/dialogs/DialogCreateAddress.tsx#L25)
+- [Import Account](https://github.com/3Dpass/wallet/blob/main/app/components/wallet/Wallet.client.tsx#L63)
+
+
+## Node Terminal cli commands
 
 - In order to generate an account (address, keys and mnemonic seed phrase) via terminal use the following:
 ```
