@@ -57,14 +57,14 @@ Use the RPC endpoint `chain_subscribeFinalizedHeads` to subscribe to a stream of
   },
 };
 ```
-## Polkadot-JS RPC examples: 
+## Polkadot-JS RPC examples 
 - [Simple connect](https://polkadot.js.org/docs/api/examples/promise/simple-connect/)
 - [Listen to new blocks](https://polkadot.js.org/docs/api/examples/promise/listen-to-blocks)
 - [Listen to balance changes](https://polkadot.js.org/docs/api/examples/promise/listen-to-balance-change/)
 - [Read storage](https://polkadot.js.org/docs/api/examples/promise/read-storage)
 - [Read storage at a specific blockhash](https://polkadot.js.org/docs/api/examples/promise/read-storage-at)
 
-## 3DPass web wallet examples:
+## 3DPass web wallet examples
 3DPass [web wallet](https://github.com/3Dpass/wallet) uses Polkadot-JS. Follow it as a reference to its exact implementation.
 - [The network state](https://github.com/3Dpass/wallet/blob/main/app/components/NetworkState.client.tsx#L35)  - here we retrieve total issuance amount, best block number etc.
  
