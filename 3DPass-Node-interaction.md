@@ -2,7 +2,6 @@
 
 In this tutorial we'll get you through some basic operations with your node. However, you should always refer to the proper documentation for the tool you are using:
 
-- [Substrate RPC API](https://paritytech.github.io/substrate/master/sc_rpc_api/index.html)
 - [Polkadot-JS RPC](https://polkadot.js.org/docs/substrate/rpc)
 - [Substrate Sidecar](https://github.com/paritytech/substrate-api-sidecar)
 
