@@ -64,3 +64,7 @@ Use the RPC endpoint `chain_subscribeFinalizedHeads` to subscribe to a stream of
 - [Read storage](https://polkadot.js.org/docs/api/examples/promise/read-storage)
 - [Read storage at a specific blockhash](https://polkadot.js.org/docs/api/examples/promise/read-storage-at)
 
+## 3DPass web wallet examples:
+3DPass [web wallet](https://github.com/3Dpass/wallet) uses Polkadot-JS. You can follow it as a reference to its exact implementation.
+- [The network state](https://github.com/3Dpass/wallet/blob/main/app/components/NetworkState.client.tsx#L35) Here we retrieve total issuance amount, best block number etc.
+ 
