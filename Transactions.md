@@ -84,3 +84,7 @@ Save the output and bring it to the machine that you will broadcast from, enter 
 ### 3DPass web wallet examples
 3DPass [web wallet](https://github.com/3Dpass/wallet) uses Polkadot-JS RPC. Follow the code examples down below as a reference to its exact implementation:
 - [Send funds](https://github.com/3Dpass/wallet/blob/main/app/components/dialogs/DialogSendFunds.tsx)
+
+### Transaction status evaluation
+Once transaction has been added in block, it's considered to be valid. However, the best chain might still be reorganized until the block is gotten finalized. And so, it's recommended to trust to the blocks finalized only. Read more 
+about [block finalization](https://github.com/3Dpass/3DP/wiki/Block-finalization). Follow the [transfer events](https://polkadot.js.org/docs/api/examples/promise/transfer-events) examples to track the current status of your transaction.
