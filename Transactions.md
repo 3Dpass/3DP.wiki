@@ -79,7 +79,7 @@ Save the output and bring it to the machine that you will broadcast from, enter 
 
 ### Polkadot-JS RPC examples
 - [Make a simple transfer](https://polkadot.js.org/docs/api/examples/promise/make-transfer)
-- [Transfer events, status](https://polkadot.js.org/docs/api/examples/promise/transfer-events)
+- [Transfer events, status of transaction](https://polkadot.js.org/docs/api/examples/promise/transfer-events)
 
 ### 3DPass web wallet examples
 3DPass [web wallet](https://github.com/3Dpass/wallet) uses Polkadot-JS RPC. Follow the code examples down below as a reference to its exact implementation:
