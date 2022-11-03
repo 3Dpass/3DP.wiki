@@ -30,7 +30,7 @@ SS58 Address (formatted): d1GtBxnPwRZVez7VsQ9H7MskPn34H59RddrR9yXqhgDYsqC3t
 ```
 ## @polkadot/keyring 
 
-Use these [guidelines](https://polkadot.js.org/docs/keyring/start/create) to create addresses and keys using @polkadot/keyring 
+Use these [guidelines](https://polkadot.js.org/docs/keyring/start/create) to create/validate addresses and keys using @polkadot/keyring in any JavaScript projects.
 
 ## 3DPass web wallet examples
 3DPass [web wallet](https://github.com/3Dpass/wallet) uses @polkadot/keyring. Follow the code examples down below as a reference to its exact implementation:
