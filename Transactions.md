@@ -90,4 +90,4 @@ Once transaction has been added in block, it's considered to be valid. However, 
 about [block finalization](https://github.com/3Dpass/3DP/wiki/Block-finalization). Follow the [transfer events](https://polkadot.js.org/docs/api/examples/promise/transfer-events) examples to track the current status of your transaction.
 
 ## Transaction list 
-One of the common ways to get transaction list and some additional data is to use the [block explorer API](https://explorer-api.3dpass.org/graphql/). 
+One of the common ways to get transaction list and some additional data is to use the [block explorer API server](https://explorer-api.3dpass.org/graphql/). Follow [3DPscan repository](https://github.com/3Dpass/explorer-api) to learn how to run it up as a standalone server. 
