@@ -88,3 +88,6 @@ Save the output and bring it to the machine that you will broadcast from, enter 
 ### Transaction status evaluation
 Once transaction has been added in block, it's considered to be valid. However, the best chain might still be reorganized until the block is gotten finalized. And so, it's recommended to trust to the blocks finalized only. Read more 
 about [block finalization](https://github.com/3Dpass/3DP/wiki/Block-finalization). Follow the [transfer events](https://polkadot.js.org/docs/api/examples/promise/transfer-events) examples to track the current status of your transaction.
+
+## Transaction list 
+One of the common ways to get transaction list and some additional data is to use the [block explorer API](https://explorer-api.3dpass.org/graphql/). 
