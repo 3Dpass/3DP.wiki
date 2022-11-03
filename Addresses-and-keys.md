@@ -124,3 +124,10 @@ Secret phrase:       fog olympic thrive recall allow page hood damage october cu
 ./target/release/poscan-consensus key insert --base-path ~/3dp-chain/ --chain mainnetSpecRaw.json --scheme Ed25519 --suri 0x9d7bf7c1ef42c97a5545adc8275347e16a7788e32b861aac45916660856aaf7e --key-type gran
 ```
 `--suri` is your Secret seed for Grandpa (not a Secret phrase, but this one `0x9d7bf7c1ef42c97a5545adc8275347e16a7788e32b861aac45916660856aaf7e` in the example above) 
+
+## Cryptography
+This is a high-level overview of the cryptography used in 3DPass. It assumes that you have some knowledge about cryptographic primitives that are generally used in blockchains such as hashes, elliptic curve cryptography (ECC), and public-private keypairs.
+
+3DPass uses Schnorrkel/Ristretto x25519 ("sr25519") as its key derivation and signing algorithm. Sr25519 is based on the same underlying [Curve25519](https://en.wikipedia.org/wiki/Curve25519) as its EdDSA counterpart, [Ed25519](https://en.wikipedia.org/wiki/EdDSA#Ed25519). However, it uses Schnorr signatures instead of the EdDSA scheme. Schnorr signatures bring some noticeable benefits over the ECDSA/EdDSA schemes. For one, it is more efficient and still retains the same feature set and security assumptions. Additionally, it allows for native multisignature through [signature aggregation](https://bitcoincore.org/en/2017/03/23/schnorr-signature-aggregation/).
+
+The names Schnorrkel and Ristretto come from the two Rust libraries that implement this scheme, the [Schnorrkel](https://github.com/w3f/schnorrkel) library for Schnorr signatures and the [Ristretto](https://ristretto.group/ristretto.html) library that makes it possible to use cofactor-8 curves like Curve25519.
