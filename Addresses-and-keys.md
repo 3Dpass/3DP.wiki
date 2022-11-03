@@ -3,9 +3,9 @@
 Master account in 3DPass is defined by a mnemonic seed phrase which can be utilized for the construction of various types of keys. Whatever key type was used, there is always a possibility to validate the standard account by its public key. Standard account ID is a public key.
 
 3DPass allows for the creation and management of different types of crypto. There are `ed25519` (Edwards) and `sr25519` (schnorrkel) types supported. There are no differences in security between `ed25519` and `sr25519` for simple signatures. At the same time, `sr25519` makes implementing more complex protocols safer. In particular, `sr25519` comes with safer version of many protocols like HDKD common in the Bitcoin and Ethereum ecosystem. 
-
-- `sr25519` (schnorrkel) - standard addresses designed to control funds with
-- `ed25519` (Edwards) - GRANDPA finalization
+- Master account (mnemonic seed phrase like `fog olympic thrive recall allow page hood damage october curtain degree bubble`)
+  - `sr25519` (schnorrkel) - standard accounts designed to control funds with
+  - `ed25519` (Edwards) - GRANDPA finalization
 
 ## SS58 Address Format
 
