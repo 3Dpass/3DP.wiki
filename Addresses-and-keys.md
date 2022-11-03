@@ -39,7 +39,7 @@ Use these [guidelines](https://polkadot.js.org/docs/keyring/start/create) to cre
 - [Import Account](https://github.com/3Dpass/wallet/blob/main/app/components/wallet/Wallet.client.tsx#L63)
 
 ## Validation of 3DPass addresses
-There are two different ways which might be used for the validation of 3dpass addresses, such as: cli command or @polkadot/keyring API. 
+There are two common ways which might be used for the validation of 3dpass addresses, such as: cli command or @polkadot/keyring API. 
 
 1. In order to validate the address via cli, there is `inspect` command, which accepts the seed phrase, a hex-encoded private key, or an SS58 address as the input URI. If the input is a valid address, it will return a list containing the corresponding public key (hex), account ID, and SS58 values. You can use it as follows: 
 
@@ -59,6 +59,30 @@ Incorrect:
 ```
 ./target/release/poscan-consensus key inspect "d1HqrBYq9qsTbBb4tQtnt9sLgh9UsS7XJbgQgr5Cb4CxH2xqd"
 Invalid phrase/URI given
+```
+2. For verification of the addresses in JavaScript projects [Polkadot.js API](https://polkadot.js.org/docs/keyring/start/create) is recommended to use: 
+```
+// Import Polkadot.js API dependencies.
+const { decodeAddress, encodeAddress } = require("@polkadot/keyring");
+const { hexToU8a, isHex } = require("@polkadot/util");
+
+// Specify an address to test.
+const address = "<addressToTest>";
+
+// Check address.
+const isValidSubstrateAddress = () => {
+  try {
+    encodeAddress(isHex(address) ? hexToU8a(address) : decodeAddress(address));
+
+    return true;
+  } catch (error) {
+    return false;
+  }
+};
+
+// Query result.
+const isValid = isValidSubstrateAddress();
+console.log(isValid);
 ```
 
 ## Additional Terminal cli commands
