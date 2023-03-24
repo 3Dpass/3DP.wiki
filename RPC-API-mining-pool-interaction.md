@@ -50,5 +50,5 @@ Parameters:
 - `hash` - the object hash proposal,
 - `proof` - miner's signature for the object hash proposal,
 - `obj_id` - object index (optional)
-- `obj` - 3D model in .obj format (the string like this [this one](https://github.com/3Dpass/3DP/wiki/RPC-method-%22pushMiningObject%22))
+- `obj` - 3D model in .obj format (the string like this [this one](https://github.com/3Dpass/3DP/wiki/RPC-method-%22pushMiningObject%22), the object must be encrypted with `ed25519` scheme, [ecies-ed25519](https://docs.rs/ecies-ed25519/latest/ecies_ed25519/) lib should be used)
 
