@@ -45,7 +45,7 @@ Parameters:
 - `member_id` - miner's P3D address,
 - `pre_hash` - from the metadata,
 - `parent_hash` - from the metadata,
-- `algo` - recognition algorithm, {Grid2d,Grid2dV2,Grid2dV3}
+- `algo` - recognition algorithm, {Grid2d,Grid2dV2}
 - `dfclty` - difficulty used for the mined hash (either min or target)
 - `hash` - the object hash proposal,
 - `proof` - miner's signature for the object hash proposal,
