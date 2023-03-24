@@ -22,6 +22,7 @@ Response:
 {"jsonrpc":"2.0","result":["0x3389a38e89de659944f46b58c454f92c9cbc4a6e310e629d40451a05cdffdc31","0x048e478a76016c759b9321c36f72e896fe0492c37e157c4df75bf629d9f74bd7","0xeeed","0x14"],"id":12}
 ```
 Parameters: 
+- `pub_key` (Node's public key for client authorization and objects encryption)
 - `pre_hash` (before the block seal),
 - `parent_hash` (parent block hash),
 - actual network difficulty,
