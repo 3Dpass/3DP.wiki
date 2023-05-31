@@ -52,3 +52,5 @@ Parameters:
 - `obj_id` - object index (optional)
 - `obj` - 3D model in .obj format (the string like this [this one](https://github.com/3Dpass/3DP/wiki/RPC-method-%22pushMiningObject%22), the object must be encrypted with `ed25519` scheme, [ecies-ed25519](https://docs.rs/ecies-ed25519/latest/ecies_ed25519/) lib should be used)
 
+Use [pass3d-pool](https://github.com/3Dpass/pass3d-pool) client as a reference. 
+
