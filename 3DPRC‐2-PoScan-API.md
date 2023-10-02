@@ -91,8 +91,15 @@ The output provides “result” parameter containing the object itself and all 
 "when_approved":101,
 "owner":"d7f5KGsoZ3xzB6Ecmv92DPizD1x5eToNHM1CPfSC1Xu4nzecN",
 "estimators":[
-     ["d1ePg4fK97U913xAnZzZ9dUf1W1XUA4bYVC2Zre8K9vjSixnc",53],
-     ["d1asoD7V6hdff4ExvtjRbdVT398Rg8fKEruYsKFS5P9mkT4fy",5]],
+     [
+       "d1ePg4fK97U913xAnZzZ9dUf1W1XUA4bYVC2Zre8K9vjSixnc",
+       53
+     ],
+     [
+       "d1asoD7V6hdff4ExvtjRbdVT398Rg8fKEruYsKFS5P9mkT4fy",
+       5
+     ]
+   ],
 "est_outliers":[],
 "approvers":[ 
      {
@@ -101,27 +108,27 @@ The output provides “result” parameter containing the object itself and all 
        "proof":"0x93b64823cb53e8c08b1ddf1b30bed611b11e0912b3b28aa3e122b2fb5d418be8"
      },      
      {
-       "account_id":"d7ePg4fK97U913xAnZzZ9dUf1W1XUA4bYVC2Zre8K9vjSixnc",
+       "account_id":"d1ePg4fK97U913xAnZzZ9dUf1W1XUA4bYVC2Zre8K9vjSixnc",
        "when":97,
        "proof":"0xcff4f0b718ee26934fa6a7739e2111d307e2e7be491047277160f92bd5dee1fb"
      },  
     {
-       "account_id":"d7ePg4fK97U913xAnZzZ9dUf1W1XUA4bYVC2Zre8K9vjSixnc",
+       "account_id":"d1ePg4fK97U913xAnZzZ9dUf1W1XUA4bYVC2Zre8K9vjSixnc",
        "when":98,
        "proof":"0xa0de6a64564f85e481fe8fbea5f8c6ddf13b3e7e66c00254f27a290407d1d99b"
      },
     {
-       "account_id":"d7ePg4fK97U913xAnZzZ9dUf1W1XUA4bYVC2Zre8K9vjSixnc",
+       "account_id":"d1ePg4fK97U913xAnZzZ9dUf1W1XUA4bYVC2Zre8K9vjSixnc",
        "when":99,
        "proof":"0x961d9110c11ceb62c447edb8576fc8721550a829814e8f69e1732f5e101e5dd4"
     },
     {
-       "account_id":"d7ePg4fK97U913xAnZzZ9dUf1W1XUA4bYVC2Zre8K9vjSixnc",
+       "account_id":"d1ePg4fK97U913xAnZzZ9dUf1W1XUA4bYVC2Zre8K9vjSixnc",
        "when":100,
        "proof":"0x9dec30de83339dffa02093cf5c2d3e110c47e2f9dc05a237f73af8cae6b89b0f"
     },
     {
-"account_id":"d7ePg4fK97U913xAnZzZ9dUf1W1XUA4bYVC2Zre8K9vjSixnc",
+"account_id":"d1ePg4fK97U913xAnZzZ9dUf1W1XUA4bYVC2Zre8K9vjSixnc",
 "when":101,
 "proof":"0x145f0fd64c2865e05f5a727d6dc316ac6164111a785b5bba8ff4fddec1c03171"
     }
@@ -141,13 +148,9 @@ Whereas the following parameters supplied:
 - `whenCreated: blockN` - the block number the object was created at
 - `whenApproved: blockN ` - the block number the object was approved at
 - `owner: <P3D address>` - the object owner (initially, this is a P3D account the object was submitted with)
-- `estimators: [P3D address, time in mSec]` - the list of Validators (P3D addresses), who voted for the object to pass the estimation threshold (2/3 validators in the validator set), the object processing time provided
-- `estOutliers:[]` - the validators ruled out of vote, due to the weird processing time
-- `approvers:[]` - the list of block authors (miners) provided their judgement on the object authenticity 
+- `estimators: [P3D address, time in mSec]` - the list of Validators (P3D addresses), who voted for the object to pass the estimation threshold (2/3 validators out of the number of validators in the set), the object processing time provided
+- `estOutliers:[P3D address, time in mSec]` - the validators ruled out of vote, due to the weird processing time
+- `approvers:[{"account_id":P3D address,"when":blockN, "proof":hash}]` - the list of block authors (miners) provided their judgement on the object authenticity. `"proof":hash` - is a "zero knowledge proof" hash (ex. the 11th hash of Grid2D output in sha256) 
 - `numApprovals: N` - the number of confirmations ordered by user
 - `estRewards: 70,000,000,000,000,000` - the validator share of rewards in minimum indivisible units “Crumbs”, 1 Crumb = 0.0000000000001 P3D), which is to be distributed among the validators(estimators)
 - `authorRewards: 30,000,000,000,000,000` - the block author share of rewards in minimun indivisible units “Crumbs”, which is to be distributed among the the miners (approvers)
-
-
-
- 
