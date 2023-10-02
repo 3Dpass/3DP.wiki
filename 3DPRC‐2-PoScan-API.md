@@ -147,7 +147,7 @@ Whereas the following parameters supplied:
 - `hashes:[]` - the HASH ID submitted by user (ex. the top 10 hashes from Grid2d output)
 - `whenCreated: blockN` - the block number the object was created at
 - `whenApproved: blockN ` - the block number the object was approved at
-- `owner: <P3D address>` - the object owner (initially, this is a P3D account the object was submitted with)
+- `owner: P3D address` - the object owner (initially, this is a P3D account the object was submitted with)
 - `estimators: [P3D address, time in mSec]` - the list of Validators (P3D addresses), who voted for the object to pass the estimation threshold (2/3 validators out of the number of validators in the set), the object processing time provided
 - `estOutliers:[P3D address, time in mSec]` - the validators ruled out of vote, due to the weird processing time
 - `approvers:[{"account_id":P3D address,"when":blockN, "proof":hash}]` - the list of block authors (miners) provided their judgement on the object authenticity. `"proof":hash` - is a "zero knowledge proof" hash (ex. the 11th hash of Grid2D output in sha256) 
