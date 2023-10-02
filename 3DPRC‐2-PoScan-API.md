@@ -154,3 +154,44 @@ Whereas the following parameters supplied:
 - `numApprovals: N` - the number of confirmations ordered by user
 - `estRewards: 70,000,000,000,000,000` - the validator share of rewards in minimum indivisible units “Crumbs”, 1 Crumb = 0.0000000000001 P3D), which is to be distributed among the validators(estimators)
 - `authorRewards: 30,000,000,000,000,000` - the block author share of rewards in minimun indivisible units “Crumbs”, which is to be distributed among the the miners (approvers)
+
+### 3. poscan.setAlgoTime
+
+This method allows to set up the time frame limit in seconds for the objets to get processed. This value can be set up by the Council vote only.
+
+```
+setAlgoTime(
+           algoTime: u32
+)
+
+```
+
+- `algoTime: u32` - the timeframe limit in seconds (10 seconds is set up by default)
+
+### 4. poscan.setFeePerByte
+
+This method allows to set up the object authentication fee. This value can be set up by the Council vote only.
+
+```
+setFeePerByte(
+            fee: u64
+)
+
+```
+- `fee: u64` - P3D/Byte for user to pay
+
+### 5. poscan.approve
+
+This method is utilized by new block authors (miners) to provide their judgement on objects “Estimated” (after the estimation procedure, performed by Validators, is completed successfully). If the estimation procedure was not successful or fully complete (ex, the object is still at “Estimating” or “Created”), the judgement and the block will be rejected by the majority of the network.
+
+```
+approve(
+        author, 
+        objIdx, 
+        proof
+)
+```
+
+- `author: P3D address` - block author
+- `objIdx: u32` - the object index on the poScan storage
+- `proof: Option<H256>` - zero-knowledge proof of work hash (see more THE OBJECT AUTHENTICATION PROTOCOL)
