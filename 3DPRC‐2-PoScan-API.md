@@ -12,7 +12,7 @@ The PoScan pallet is integrated into 3dpass network runtime providing the access
 
 ### 1. poscan.putObject
 
-This method allows to put an object into the poScan storage. The object authentication procedure will be triggered, as well. Either, the object will be **Approved** or **NotApproved** as a result (see more THE OBJECT AUTHENTICATION PROTOCOL). 
+This method allows for users to put an object into the poScan storage. The object authentication procedure will be triggered, as well. Either, the object will be **Approved** or **NotApproved** as a result (see more THE OBJECT AUTHENTICATION PROTOCOL). 
 
 - If **“Approved**”, the object will be allowed for any further operation with the asset (property rights transfers, backed currency issuance, etc), and the copy protection will be applied. The object will be available on the network storage with all the authentication history data attached.
 
