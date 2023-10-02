@@ -58,7 +58,7 @@ curl -H "Content-Type: application/json" -d
 "params": [0]
 }' http://localhost:9933/
 ```
-Where the `"params": [0]` is the object index value
+- Where the `"params": [0]` is the object index value
 
 The output provides “result” parameter containing the object itself and all the history related to:
 
@@ -131,4 +131,23 @@ The output provides “result” parameter containing the object itself and all 
 "author_rewards":30000000000000000
 }
 ```
+
+Whereas the following parameters supplied:
+
+- `state: {Status: blockN}` - current status of the authentication process (ex. Estimated: 2,693 - the block at which the estimation finished)
+- `obj:` - the object submitted by user (ex. 3D model in .obj format)
+- `category: {Objects3D: Grid2dLow}` - the object category and the algorithm preset used for its authentication
+- `hashes:[]` - the HASH ID submitted by user (ex. the top 10 hashes from Grid2d output)
+- `whenCreated: blockN` - the block number the object was created at
+- `whenApproved: blockN ` - the block number the object was approved at
+- `owner: <P3D address>` - the object owner (initially, this is a P3D account the object was submitted with)
+- `estimators: [P3D address, time in mSec]` - the list of Validators (P3D addresses), who voted for the object to pass the estimation threshold (2/3 validators in the validator set), the object processing time provided
+- `estOutliers:[]` - the validators ruled out of vote, due to the weird processing time
+- `approvers:[]` - the list of block authors (miners) provided their judgement on the object authenticity 
+- `numApprovals: N` - the number of confirmations ordered by user
+- `estRewards: 70,000,000,000,000,000` - the validator share of rewards in minimum indivisible units “Crumbs”, 1 Crumb = 0.0000000000001 P3D), which is to be distributed among the validators(estimators)
+- `authorRewards: 30,000,000,000,000,000` - the block author share of rewards in minimun indivisible units “Crumbs”, which is to be distributed among the the miners (approvers)
+
+
+
  
