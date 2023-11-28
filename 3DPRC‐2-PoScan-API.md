@@ -37,7 +37,6 @@ putObject(
 - `Drawings2D`, 
 - `Music`, 
 - `Biometrics`,
-- `Biometrics`, 
 - `Movements`, 
 - `Texts`
 
