@@ -48,3 +48,7 @@ addLiquidity(
 - `amount2Min: u128` - min amount of the asset 2 you would be happy to provide
 - `mintTo: AccountId32` - P3D account to send LP tokens to (the liquidity pool share)
 
+### 3. assetConversion.removeLiquidity
+This method allows to remove liquidity out of the pool and get the share (in the LP tokens) burnt.
+
+
