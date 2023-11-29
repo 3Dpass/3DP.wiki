@@ -3,7 +3,7 @@ There is an embedded Substrate DEX module called [Asset Conversion](https://gith
 
 ## Overview
 
-This pallet allows to:
+DEX module API allows to:
 
   - create a liquidity pool for 2 assets
   - provide liquidity to the pool in exchange for its LP (Liquidity Pool) token
