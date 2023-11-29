@@ -23,8 +23,8 @@ createPool(
         asset2
 )
 ```
-- `asset1: Asset: u32 or Native` - pick up the asset id `Asset: u32` on [poscanAssets](https://github.com/3Dpass/3DP/tree/main/pallets/poscan-assets) module storage or `Native` for P3D
-- `asset2: Asset: u32 or Native` - `Asset: u32` or `Native` (for P3D)
+- `asset1:` - pick up the asset id `Asset: u32` on [poscanAssets](https://github.com/3Dpass/3DP/tree/main/pallets/poscan-assets) module storage or `Native` for P3D
+- `asset2:` - `Asset: u32` or `Native` (for P3D)
 
 ### 2. assetConversion.addLiquidity
 This method allows to add liquidity to the pool actually created. 
