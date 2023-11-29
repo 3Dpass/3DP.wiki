@@ -231,4 +231,9 @@ create(
 - `id: Compact<u32>` - the index id for the asset
 - `admin: AccountId` - the admin P3D account
 - `minBalance: u128` - min balance in tokens to keep the account alive
+- `objDetails`: 
+  - `objIdx: u32` - the object index id on the [poScan](https://github.com/3Dpass/3DP/tree/main/pallets/poscan) module storage
+  - `propIdx: u32` - the property index id on the [poScan](https://github.com/3Dpass/3DP/tree/main/pallets/poscan) module storage
+  - `maxSupply: u128` - MaxSupply limit in tokens, which is going to be apply to the asset. Must not exceed the object property `MaxValue` (see more [poscan.putObject](#1-poscanputobject)
+
 
