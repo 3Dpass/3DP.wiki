@@ -40,8 +40,8 @@ addLiquidity(
          mintTo
 )
 ```
-- `asset1:` - on-chain asset id `Asset: u32` on [poscanAssets](https://github.com/3Dpass/3DP/tree/main/pallets/poscan-assets) module storage or `Native` (for P3D)
-- `asset2:` - on-chain asset id `Asset: u32` or `Native` (for P3D)
+- `asset1:` - on-chain asset id `AssetId: u32` on [poscanAssets](https://github.com/3Dpass/3DP/tree/main/pallets/poscan-assets) module storage or `Native` (for P3D)
+- `asset2:` - on-chain asset id `AssetId: u32` or `Native` (for P3D)
 - `amount1Desired: u128` - the amount of the asset 1 desired to provide (NOTE: an optimal amount will be calculated and might be different)
 - `amount2Desired: u128` - the amount of the asset 2 desired to provide (NOTE: an optimal amount will be calculated and might be different)
 - `amount1Min: u128` - min amount of the asset 1 you would be happy to provide
@@ -61,9 +61,27 @@ removeLiquidity(
              withdrawTo
 )
 ```
-- `asset1:` - on-chain asset id `Asset: u32` on [poscanAssets](https://github.com/3Dpass/3DP/tree/main/pallets/poscan-assets) module storage or `Native` (for P3D)
-- `asset2:` - on-chain asset id `Asset: u32` or `Native` (for P3D)
+- `asset1:` - on-chain asset id `AssetId: u32` on [poscanAssets](https://github.com/3Dpass/3DP/tree/main/pallets/poscan-assets) module storage or `Native` (for P3D)
+- `asset2:` - on-chain asset id `AssetId: u32` or `Native` (for P3D)
 - `lpTokenBurn: u128` - amount of the LP tokens to burn
 - `amount1MinReceive: u128` - amount of the asset 1 tokens you would be happy to receive (the actual amount will be calculated during the process)
 - `amount2MinReceive: u128` - amount of the asset 2 tokens you would be happy to receive (the actual amount will be calculated during the process)
+- `withdrawTo: AccountId32` - P3D account to withdraw
 
+### 4. assetConversion.swapExactTokensForTokens
+This method allows to swap a certain amount of tokens of the `asset 1` into the `asset 2` (the amount of tokens of the asset 2 to receive will be calculated during the swap).
+```
+swapExactTokensForTokens(
+            path, 
+            amountIn, 
+            amountOutMin, 
+            sendTo, 
+            keepAlive
+)
+```
+- `path:` - the path for the swap (from `0` to `1`)
+  - `0:` `AssetId: u32` on [poscanAssets](https://github.com/3Dpass/3DP/tree/main/pallets/poscan-assets) module storage or `Native` (for P3D)
+  - `1:` `AssetId: u32` or `Native` (for P3D)
+- `amountIn: u128` - a certain amount of tokens you give
+- `amountOutMin: u128`  - minimum amount of tokens you would be happy to receive 
+- `sendTo: AccountId32` - P3D account to receive
