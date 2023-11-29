@@ -69,7 +69,7 @@ removeLiquidity(
 - `withdrawTo: AccountId32` - P3D account to withdraw
 
 ### 4. Extrinsic 'assetConversion.swapExactTokensForTokens'
-This method allows to swap a certain amount of tokens of the `asset 1` into the `asset 2` (the amount of tokens of the asset 2 to receive will be calculated during the swap).
+This method allows to swap a certain amount of tokens of the `asset 1` into the `asset 2` (the amount of tokens to receive will be calculated during the swap).
 ```
 swapExactTokensForTokens(
             path, 
@@ -100,5 +100,26 @@ quote_price_exact_tokens_for_tokens(
     include_fee: bool
 ) -> Result<Option<Balance>, ApiError>
 ```
-
 Note that the price may have changed by the time the transaction is executed. (Use `amount_out_min` to control slippage.)
+
+### 6. Extrinsic 'swap_tokens_for_exact_tokens'
+This method allows to swap some tokens of the `asset 1` (the amount of tokens to send will be calculated during the swap) into a certain amount of tokens of the `asset 2`.
+
+```
+swapTokensForExactTokens(
+           path, 
+           amountOut, 
+           amountInMax, 
+           sendTo, 
+           keepAlive
+)
+```
+- `path:` - the path for the swap (from `0` to `1`)
+ - `0:` `AssetId: u32` on [poscanAssets](https://github.com/3Dpass/3DP/tree/main/pallets/poscan-assets) module storage or `Native` (for P3D)
+ - `1:` `AssetId: u32` or `Native` (for P3D)
+- `amountOut: u128` - a certain amount of tokens to receive
+- `amountInMax: u128` - the max amount of tokens you would be happy to give
+- `sendTo: AccountId32` - P3D account to receive
+- `keepAlive: bool` - preserves the min amount of tokens on sender's account to keep it alive after the transfer
+
+
