@@ -4,7 +4,7 @@
 
 Every tokenized object acquires its unique on-chain identity [HASH ID](https://3dpass.org/features#3drecognition-hash-id). By means of utilization of recognition algorithms implemented, all the assets approved by the network, will be protected from being copied to the extent of the error of the algorithm precision.
 
-The [PoScan pallet](https://github.com/3Dpass/3DP/tree/main/pallets/poscan) (Substrate-based) is integrated into 3dpass network runtime providing the access to the network decentralized storage by means of the object tokenization API, which allows for:
+There are [PoScan pallet](https://github.com/3Dpass/3DP/tree/main/pallets/poscan) and [poscanAssets pallet](https://github.com/3Dpass/3DP/tree/main/pallets/poscan-assets) integrated into 3Dpass Node runtime providing the access to the network decentralized storage by means of the object tokenization API, which allows for:
 - the user object authentication and its protection from being copied to the extent for the recognition algorithm precision;
 - non-fungible digital asset creation;
 - property rights definition and its transfers;
