@@ -27,7 +27,7 @@ createPool(
 - `asset2:` - `Asset: u32` or `Native` (for P3D)
 
 ### 2. assetConversion.addLiquidity
-This method allows to add liquidity to the pool actually created. 
+This method allows to add liquidity to the pool actually created and get its share in the LP tokens.
 
 ```
 addLiquidity(
