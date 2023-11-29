@@ -1,4 +1,4 @@
-# DEX (decentralized exchange) embedded module API
+# Asset Conversion embedded module
 There is an embedded substrate DEX module called [Asset Conversion](https://github.com/3Dpass/3DP/tree/main/pallets/asset-conversion) implemented into the "Ledger of Things" runtime, which allows to swap one on-chain asset to another by means of a constant product formula. The pallet is based on [Uniswap V2](https://github.com/Uniswap/v2-core) logic.
 
 ## Overview
