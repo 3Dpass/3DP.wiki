@@ -23,5 +23,9 @@ createPool(
         asset2
 )
 ```
+- `asset1:Asset: u32` - the asset id on [poscanAssets](https://github.com/3Dpass/3DP/tree/main/pallets/poscan-assets) module storage, if you'd like to pick up an on-chain asset
+- `asset2:Asset: Native` - `Native` is supposed to be used for P3D
+
+
 
 
