@@ -40,7 +40,11 @@ addLiquidity(
          mintTo
 )
 ```
-- `asset1` - on-chain asset id `Asset: u32` on [poscanAssets](https://github.com/3Dpass/3DP/tree/main/pallets/poscan-assets) module storage or `Native` (for P3D)
-- `asset2` - on-chain asset id `Asset: u32` or `Native` (for P3D)
-- `amount1Desired: u128` - 
-- `amount2Desired: u128`
+- `asset1:` - on-chain asset id `Asset: u32` on [poscanAssets](https://github.com/3Dpass/3DP/tree/main/pallets/poscan-assets) module storage or `Native` (for P3D)
+- `asset2:` - on-chain asset id `Asset: u32` or `Native` (for P3D)
+- `amount1Desired: u128` - the amount of the asset 1 desired to provide (NOTE: an optimal amount will be calculated and might be different)
+- `amount2Desired: u128` - the amount of the asset 2 desired to provide (NOTE: an optimal amount will be calculated and might be different)
+- `amount1Min: u128` - min amount of the asset 1 you would be happy to provide
+- `amount2Min: u128` - min amount of the asset 2 you would be happy to provide
+- `mintTo: AccountId32` - P3D account to send LP tokens to (the liquidity pool share)
+
