@@ -234,6 +234,22 @@ create(
 - `objDetails`: 
   - `objIdx: u32` - the object index id on the [poScan](https://github.com/3Dpass/3DP/tree/main/pallets/poscan) module storage
   - `propIdx: u32` - the property index id on the [poScan](https://github.com/3Dpass/3DP/tree/main/pallets/poscan) module storage
-  - `maxSupply: u128` - MaxSupply limit in tokens, which is going to be apply to the asset. Must not exceed the object property `MaxValue` (see more [poscan.putObject](#1-poscanputobject)
+  - `maxSupply: u128` - MaxSupply limit in tokens, which is going to be apply to the asset. Must not exceed the object property `MaxValue` (see more [poscan.putObject](#1-poscanputobject)).
 
+### 7. poscanAssets.setMetadata
+
+This method allows to set up metadata for the asset actually created. 
+
+```
+setMetadata(
+         id, 
+         name, 
+         symbol, 
+         decimals
+)
+```
+- `id: Compact<u32>` - the index id of the asset, actually existing on the [poscanAssets](https://github.com/3Dpass/3DP/tree/main/pallets/poscan-assets) module storage, you are about to set up metadata for
+- `name: Bytes` - the asset name (ex. "My very expensive diamond shares")
+- `symbol: Bytes` - the asset symbol (ex. XYZ - 1000 XYZ)
+- `decimals: u8` - the number of decimals applied to the asset (ex. `decimals: 4` will set up min indivisible unit at 0.0001)
 
