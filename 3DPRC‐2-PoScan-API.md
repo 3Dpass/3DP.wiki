@@ -228,4 +228,7 @@ create(
     objDetails
 )
 ```
+- `id: Compact<u32>` - the index id for the asset
+- `admin: AccountId` - the admin P3D account
+- `minBalance: u128` - min balance in tokens to keep the account alive
 
