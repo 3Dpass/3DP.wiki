@@ -255,4 +255,16 @@ setMetadata(
 
 ### 8. poscanAssts.Mint
 
-Once having the asset created and set up its metadata, it is possible to use this method to mint some tokens. 
+Once having the asset created and set up its metadata, it is possible to use this method to mint some tokens. `MaxSupply` limit the asset has been [created](#6-poscanassetscreate) with cannot be exceeded.
+
+```
+mint(
+   id,
+   amount
+)
+```
+-  `id: Compact<u32>` -  the index id of the asset, actually existing on the [poscanAssets](https://github.com/3Dpass/3DP/tree/main/pallets/poscan-assets) module storage, you are about to mint tokens for
+- `amount: Compact<u128>` - amount to mint
+
+
+
