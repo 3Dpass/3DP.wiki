@@ -15,7 +15,7 @@ The module API allows to:
 ## API 
 
 ### assetConversion.createPool
-This method allows to create a liquidity pool for a pair of assets, each of which could be either an on-chain asset (token issued on The Ledger of Things by the [poscanAssets](https://github.com/3Dpass/3DP/tree/main/pallets/poscan-assets) module or the native currency P3D. 
+This method allows to create a liquidity pool for a couple of assets, each of which could be either an on-chain asset (a token issued on The Ledger of Things by the [poscanAssets](https://github.com/3Dpass/3DP/tree/main/pallets/poscan-assets) module or the native currency P3D. The associated new `lp_token` asset will be created as well (the id of the LP token is returned in the `Event::PoolCreated` event).
 
 ```
 createPool(
@@ -26,6 +26,7 @@ createPool(
 - `asset1:Asset: u32` - the asset id on [poscanAssets](https://github.com/3Dpass/3DP/tree/main/pallets/poscan-assets) module storage, if you'd like to pick up an on-chain asset
 - `asset2:Asset: Native` - `Native` is supposed to be used for P3D
 
+### assetConversion.addLiquidity
 
 
 
