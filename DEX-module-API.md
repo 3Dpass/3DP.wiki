@@ -115,8 +115,8 @@ swapTokensForExactTokens(
 )
 ```
 - `path:` - the path for the swap (from `0` to `1`)
- - `0:` `AssetId: u32` on [poscanAssets](https://github.com/3Dpass/3DP/tree/main/pallets/poscan-assets) module storage or `Native` (for P3D)
- - `1:` `AssetId: u32` or `Native` (for P3D)
+  - `0:` `AssetId: u32` on [poscanAssets](https://github.com/3Dpass/3DP/tree/main/pallets/poscan-assets) module storage or `Native` (for P3D)
+  - `1:` `AssetId: u32` or `Native` (for P3D)
 - `amountOut: u128` - a certain amount of tokens to receive
 - `amountInMax: u128` - the max amount of tokens you would be happy to give
 - `sendTo: AccountId32` - P3D account to receive
