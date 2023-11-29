@@ -14,7 +14,7 @@ The [PoScan pallet](https://github.com/3Dpass/3DP/tree/main/pallets/poscan) (Sub
 
 ### 1. poscan.putObject
 
-This method allows for users to put an object into the poScan storage. The object authentication procedure will be triggered, as well. Either, the object will be `Approved` or `NotApproved` as a result (see more [THE OBJECT AUTHENTICATION PROTOCOL](https://github.com/3Dpass/whitepaper/blob/main/3DPRC-2.md#the-object-authentication-protocol)). 
+This method, provided by [poScan](https://github.com/3Dpass/3DP/tree/main/pallets/poscan) module, allows for users to put an object into the poScan storage. The object authentication procedure will be triggered, as well. Either, the object will be `Approved` or `NotApproved` as a result (see more [THE OBJECT AUTHENTICATION PROTOCOL](https://github.com/3Dpass/whitepaper/blob/main/3DPRC-2.md#the-object-authentication-protocol)). 
 
 - If `Approved`, the object will be allowed for any further operation with the asset (property rights transfers, backed currency issuance, etc), and the copy protection will be applied. The object will be available on the network storage with all the authentication history data attached.
 
@@ -211,3 +211,10 @@ approve(
 - `author: P3D address` - block author
 - `objIdx: u32` - the object index on the poScan storage
 - `proof: Option<H256>` - zero-knowledge proof of work hash (see more [THE OBJECT AUTHENTICATION PROTOCOL](https://github.com/3Dpass/whitepaper/blob/main/3DPRC-2.md#the-object-authentication-protocol))
+
+### 6. poscanAssets.Create
+
+This method, provided by the [poscanAssets](https://github.com/3Dpass/3DP/tree/main/pallets/poscan-assets) module, allows for the object owner to create a backed currency (a token backed by the object). Only one of the object properties is allowed to be tokenized, as long as the object has been `Approved` at the authentication stage (see more [poscan.putObject](#1-poscanputobject)). By means of dealing with the object properties, it becomes possible to turn the object into either Fungible asset or Non-fungible one, depending of the purpose of its tokenization. 
+
+
+
