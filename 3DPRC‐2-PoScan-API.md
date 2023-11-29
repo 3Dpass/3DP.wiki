@@ -277,3 +277,6 @@ transfer(
        amount
 )
 ```
+- `id: Compact<u32>` -  the index id of the asset, actually created on the [poscanAssets](https://github.com/3Dpass/3DP/tree/main/pallets/poscan-assets) module storage
+- `target: AccountId` - P3D account to receive some tokens
+- `amount: Compact<u128>` - amount to transfer
