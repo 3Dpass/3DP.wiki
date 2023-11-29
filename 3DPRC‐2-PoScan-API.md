@@ -13,7 +13,7 @@ There are [PoScan pallet](https://github.com/3Dpass/3DP/tree/main/pallets/poscan
 
 ## API
 
-### 1. poscan.putObject
+### 1. Extrinsic 'poscan.putObject'
 
 This method, provided by [poScan](https://github.com/3Dpass/3DP/tree/main/pallets/poscan) module, allows for users to put an object into the poScan storage. The object authentication procedure will be triggered, as well. Either, the object will be `Approved` or `NotApproved` as a result (see more [THE OBJECT AUTHENTICATION PROTOCOL](https://github.com/3Dpass/whitepaper/blob/main/3DPRC-2.md#the-object-authentication-protocol)). 
 
@@ -172,7 +172,7 @@ Whereas the following parameters supplied:
 `maxValue: u128` - Max Supply limit for tokens, backed by this property (might be issued, if having the object at `Approved`).
 
 
-### 3. poscan.setAlgoTime
+### 3. Extrinsic 'poscan.setAlgoTime'
 
 This method allows to set up the time frame limit in seconds for the objets to get processed. This value can be set up by the Council vote only.
 
@@ -185,7 +185,7 @@ setAlgoTime(
 
 - `algoTime: u32` - the timeframe limit in seconds (10 seconds is set up by default)
 
-### 4. poscan.setFeePerByte
+### 4. Extrinsic 'poscan.setFeePerByte'
 
 This method allows to set up the object authentication fee. This value can be set up by the Council vote only.
 
@@ -213,7 +213,7 @@ approve(
 - `objIdx: u32` - the object index on the poScan storage
 - `proof: Option<H256>` - zero-knowledge proof of work hash (see more [THE OBJECT AUTHENTICATION PROTOCOL](https://github.com/3Dpass/whitepaper/blob/main/3DPRC-2.md#the-object-authentication-protocol))
 
-### 6. poscanAssets.Create
+### 6. Extrinsic 'poscanAssets.Create'
 
 This method, provided by the [poscanAssets](https://github.com/3Dpass/3DP/tree/main/pallets/poscan-assets) module, allows for the object owner to create a backed currency (a token backed by the object). Only one of the object properties is allowed to be tokenized, as long as the object has been `Approved` at the authentication stage (see more [poscan.putObject](#1-poscanputobject)). 
 
@@ -237,7 +237,7 @@ create(
   - `propIdx: u32` - the property index id on the [poScan](https://github.com/3Dpass/3DP/tree/main/pallets/poscan) module storage
   - `maxSupply: u128` - MaxSupply limit in tokens, which is going to be apply to the asset. Must not exceed the object property `MaxValue` (see more [poscan.putObject](#1-poscanputobject)).
 
-### 7. poscanAssets.setMetadata
+### 7. Extrinsic 'poscanAssets.setMetadata'
 
 This method allows to set up metadata for the asset actually created. 
 
@@ -254,7 +254,7 @@ setMetadata(
 - `symbol: Bytes` - the asset symbol (ex. XYZ - 1000 XYZ)
 - `decimals: u8` - the number of decimals applied to the asset (ex. `decimals: 4` will set up min indivisible unit at `0.0001 XYZ`)
 
-### 8. poscanAssts.Mint
+### 8. Extrinsic 'poscanAssts.Mint'
 
 Once having the asset created and set up its metadata, it is possible to use this method to mint some tokens. `MaxSupply` limit the asset has been [created](#6-poscanassetscreate) with cannot be exceeded.
 
@@ -267,7 +267,7 @@ mint(
 -  `id: Compact<u32>` -  the index id of the asset, actually existing on the [poscanAssets](https://github.com/3Dpass/3DP/tree/main/pallets/poscan-assets) module storage, you are about to mint tokens for
 - `amount: Compact<u128>` - amount to mint
 
-### 9. poscanAssets.Transfer
+### 9. Extrinsic 'poscanAssets.Transfer'
 
 This method allows to transfer minted tokens from one account to another. Some P3D is required to cover the Ledger of Things transaction fee. 
 
