@@ -14,7 +14,7 @@ The module API allows to:
 
 ## API 
 
-### 1. Extrinsic assetConversion.createPool
+### 1. Extrinsic 'assetConversion.createPool'
 This method allows to create a liquidity pool for a couple of assets, each of which could be either an on-chain asset (a token issued on The Ledger of Things by the [poscanAssets](https://github.com/3Dpass/3DP/tree/main/pallets/poscan-assets) module or the native currency P3D. The associated new `lp_token` asset will be created as well (the id of the LP token is returned in the `Event::PoolCreated` event).
 
 ```
@@ -26,7 +26,7 @@ createPool(
 - `asset1:` - pick up the asset id `Asset: u32` on [poscanAssets](https://github.com/3Dpass/3DP/tree/main/pallets/poscan-assets) module storage or `Native` for P3D
 - `asset2:` - `Asset: u32` or `Native` (for P3D)
 
-### 2. Extrinsic assetConversion.addLiquidity
+### 2. Extrinsic 'assetConversion.addLiquidity'
 This method allows to add liquidity to the pool actually created and get its share in the LP tokens.
 
 ```
@@ -48,7 +48,7 @@ addLiquidity(
 - `amount2Min: u128` - min amount of the asset 2 you would be happy to provide
 - `mintTo: AccountId32` - P3D account to send LP tokens to (the liquidity pool share)
 
-### 3. Extrinsic assetConversion.removeLiquidity
+### 3. Extrinsic 'assetConversion.removeLiquidity'
 This method allows to remove liquidity out of the pool and get the share (in the LP tokens) burnt.
 
 ```
@@ -68,7 +68,7 @@ removeLiquidity(
 - `amount2MinReceive: u128` - amount of the asset 2 tokens you would be happy to receive (the actual amount will be calculated during the process)
 - `withdrawTo: AccountId32` - P3D account to withdraw
 
-### 4. Extrinsic assetConversion.swapExactTokensForTokens
+### 4. Extrinsic 'assetConversion.swapExactTokensForTokens'
 This method allows to swap a certain amount of tokens of the `asset 1` into the `asset 2` (the amount of tokens of the asset 2 to receive will be calculated during the swap).
 ```
 swapExactTokensForTokens(
@@ -87,7 +87,7 @@ swapExactTokensForTokens(
 - `sendTo: AccountId32` - P3D account to receive
 - `keepAlive: bool` - preserves the min amount of tokens on sender's account to keep it alive after the transfer
 
-### 5. Runtime Call quote_price_exact_tokens_for_tokens
+### 5. Runtime Call 'quote_price_exact_tokens_for_tokens'
 Provides a quote for `swapExactTokensForTokens`
 
 ```
