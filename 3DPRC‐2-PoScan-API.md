@@ -230,7 +230,7 @@ create(
 ```
 - `id: Compact<u32>` - the index id for the asset
 - `admin: AccountId` - the admin P3D account
-- `minBalance: u128` - min balance in tokens to keep the account alive
+- `minBalance: u128` - min balance in tokens to keep any account alive (accounts going below min balance are going to be removed)
 - `objDetails`: 
   - `objIdx: u32` - the object index id on the [poScan](https://github.com/3Dpass/3DP/tree/main/pallets/poscan) module storage
   - `propIdx: u32` - the property index id on the [poScan](https://github.com/3Dpass/3DP/tree/main/pallets/poscan) module storage
