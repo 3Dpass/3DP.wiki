@@ -122,4 +122,17 @@ swapTokensForExactTokens(
 - `sendTo: AccountId32` - P3D account to receive
 - `keepAlive: bool` - preserves the min amount of tokens on sender's account to keep it alive after the transfer
 
+### 7. Runtime call 'quote_price_tokens_for_exact_tokens'
+Provides a quote for `swap_tokens_for_exact_tokens`
 
+```
+quote_price_tokens_for_exact_tokens(
+    &self,
+    __runtime_api_at_param__: <Block as BlockT>::Hash,
+    asset1: AssetId,
+    asset2: AssetId,
+    amount: AssetBalance,
+    include_fee: bool
+) -> Result<Option<Balance>, ApiError>
+```
+Note that the price may have changed by the time the transaction is executed. (Use `amount_in_max` to control slippage.)
