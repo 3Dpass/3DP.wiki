@@ -51,4 +51,15 @@ addLiquidity(
 ### 3. assetConversion.removeLiquidity
 This method allows to remove liquidity out of the pool and get the share (in the LP tokens) burnt.
 
+```
+removeLiquidity(
+             asset1, 
+             asset2, 
+             lpTokenBurn, 
+             amount1MinReceive, 
+             amount2MinReceive, 
+             withdrawTo
+)
+```
+
 
