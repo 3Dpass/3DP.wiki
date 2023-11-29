@@ -12,3 +12,16 @@ The module API allows to:
   - query for the exchange price via the runtime call endpoint
   - query for the liquidity pool size
 
+## API 
+
+### assetConversion.createPool
+This method allows to create a liquidity pool for a pair of assets, each of which could be either an on-chain asset (token issued on The Ledger of Things by the [poscanAssets](https://github.com/3Dpass/3DP/tree/main/pallets/poscan-assets) module or the native currency P3D. 
+
+```
+createPool(
+        asset1, 
+        asset2
+)
+```
+
+
