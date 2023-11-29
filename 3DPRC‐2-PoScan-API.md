@@ -2,7 +2,7 @@
 
 [3DPRC-2](https://github.com/3Dpass/whitepaper/blob/main/3DPRC-2.md) (3Dpass Request for Comments), proposed by PaulS in September 2023, is a standard p2p protocol for the tokenization of objects operating within “The Ledger of Things” decentralized blockchain platform.
 
-Every tokenized object acquires its unique on-chain identity HASH ID. By means of utilization of recognition algorithms implemented, all the assets approved by the network, will be protected from being copied to the extent of the error of the algorithm precision.
+Every tokenized object acquires its unique on-chain identity [HASH ID](https://3dpass.org/features#3drecognition-hash-id). By means of utilization of recognition algorithms implemented, all the assets approved by the network, will be protected from being copied to the extent of the error of the algorithm precision.
 
 The [PoScan pallet](https://github.com/3Dpass/3DP/tree/main/pallets/poscan) (Substrate-based) is integrated into 3dpass network runtime providing the access to the network decentralized storage by means of the object tokenization API, which allows for:
 - the user object authentication and its protection from being copied to the extent for the recognition algorithm precision;
@@ -253,3 +253,6 @@ setMetadata(
 - `symbol: Bytes` - the asset symbol (ex. XYZ - 1000 XYZ)
 - `decimals: u8` - the number of decimals applied to the asset (ex. `decimals: 4` will set up min indivisible unit at `0.0001 XYZ`)
 
+### 8. poscanAssts.Mint
+
+Once having the asset created and set up its metadata, it is possible to use this method to mint some tokens. 
