@@ -266,5 +266,14 @@ mint(
 -  `id: Compact<u32>` -  the index id of the asset, actually existing on the [poscanAssets](https://github.com/3Dpass/3DP/tree/main/pallets/poscan-assets) module storage, you are about to mint tokens for
 - `amount: Compact<u128>` - amount to mint
 
+### 9. poscanAssets.Transfer
 
+This method allows to transfer minted tokens from one account to another. Some P3D is required to cover the Ledger of Things transaction fee. 
 
+```
+transfer(
+       id, 
+       target, 
+       amount
+)
+```
