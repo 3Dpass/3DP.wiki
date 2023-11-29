@@ -61,5 +61,9 @@ removeLiquidity(
              withdrawTo
 )
 ```
-
+- `asset1:` - on-chain asset id `Asset: u32` on [poscanAssets](https://github.com/3Dpass/3DP/tree/main/pallets/poscan-assets) module storage or `Native` (for P3D)
+- `asset2:` - on-chain asset id `Asset: u32` or `Native` (for P3D)
+- `lpTokenBurn: u128` - amount of the LP tokens to burn
+- `amount1MinReceive: u128` - amount of the asset 1 tokens you would be happy to receive (the actual amount will be calculated during the process)
+- `amount2MinReceive: u128` - amount of the asset 2 tokens you would be happy to receive (the actual amount will be calculated during the process)
 
