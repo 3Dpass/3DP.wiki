@@ -251,5 +251,5 @@ setMetadata(
 - `id: Compact<u32>` - the index id of the asset, actually existing on the [poscanAssets](https://github.com/3Dpass/3DP/tree/main/pallets/poscan-assets) module storage, you are about to set up metadata for
 - `name: Bytes` - the asset name (ex. "My very expensive diamond shares")
 - `symbol: Bytes` - the asset symbol (ex. XYZ - 1000 XYZ)
-- `decimals: u8` - the number of decimals applied to the asset (ex. `decimals: 4` will set up min indivisible unit at 0.0001)
+- `decimals: u8` - the number of decimals applied to the asset (ex. `decimals: 4` will set up min indivisible unit at `0.0001 XYZ`)
 
