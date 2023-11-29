@@ -8,7 +8,8 @@ There are [PoScan pallet](https://github.com/3Dpass/3DP/tree/main/pallets/poscan
 - the user object authentication and its protection from being copied to the extent for the recognition algorithm precision;
 - non-fungible digital asset creation;
 - property rights definition and its transfers;
-- backed cryptocurrency issuance (the tokenization of the object share).
+- backed cryptocurrency issuance (the tokenization of the object share);
+- the asset management
 
 ## API
 
