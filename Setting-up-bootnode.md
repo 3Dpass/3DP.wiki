@@ -39,7 +39,7 @@ The output is a key pair (public key and private key)
 ## Run your bootnode with the Node-key generated
 Use `--node-key` parameter to run the node with the node key specified: 
 ```
-./target/release/poscan-consensus --base-path ~/3dp-chain/ --chain mainnetSpecRaw.json --name MyNodeName --validator --telemetry-url "wss://submit.telemetry.3dpscan.io/submit 0" --author 0xccc201f5b3e7036c5ea534096d75befbda68a9b285025csd7105bc4726f02f7e --threads 2 --no-mdns --node-key 005f76fa0bd924e7843962eae7ef56bf7731376ec80c36023f79e7abbdb39e79
+./target/release/poscan-consensus --base-path ~/3dp-chain/ --chain mainnetSpecRaw.json --name MyNodeName --validator --telemetry-url "wss://submit.telemetry.3dpscan.io/submit 0" --author <my_account_public_key> --threads 2 --no-mdns --node-key 005f76fa0bd924e7843962eae7ef56bf7731376ec80c36023f79e7abbdb39e79
 ```
 
 ## Share your bootnode address with others
