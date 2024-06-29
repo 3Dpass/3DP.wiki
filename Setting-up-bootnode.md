@@ -27,7 +27,7 @@ Use this command to generate stable Node-key for your bootnode:
 
 ```
 cd 3DP
-./target/release/poscan-consensus key generate-node-key --base-path ~/3dp-chain/ --chain mainnetSpecRaw.json
+./target/release/poscan-consensus key generate-node-key
 ```
 
 The output is a key pair (public key and private key)
