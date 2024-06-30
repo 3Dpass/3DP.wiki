@@ -18,7 +18,7 @@ This part of the ChainSpec is editable, meaning anyone can replace or change any
 ```
 
 ## Requirements
-The node should be able to catch up with the chain, and one `ipv4` public address is required. 
+The node should be able to catch up with the chain, and one `ipv4` static address is required. 
 
 ## Generate Node-key
 Use this command to generate stable Node-key for your bootnode: 
