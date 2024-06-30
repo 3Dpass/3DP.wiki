@@ -1,7 +1,7 @@
 # Setting up Bootnode
 
 Bootnode is a regular node providing the a bunch of initial peers for newcomers to start off syncing with.
-The bootnode list is introduced by the network ChainSpec file the node is getting started with. The Ledger of Things [mainnetChainSpec](https://github.com/3Dpass/3DP/blob/main/mainnetSpecRaw.json)
+The bootnode list is introduced by the network ChainSpec file the node is getting started with. The Ledger of Things [mainnetChainSpecRaw.json](https://github.com/3Dpass/3DP/blob/main/mainnetSpecRaw.json)
 
 This part of the ChainSpec is editable, meaning anyone can replace or change any bootnode in the list and get the node running with new bootnodes: 
 ```
@@ -44,7 +44,7 @@ Use `--node-key` parameter to run the node with the node key specified:
 
 ## Share your bootnode address with others
 
-Use you server `ipv4` address and the bootnode public key to create the line for the ChainSpec. For example: 
+Use you server `ipv4` address and the bootnode public key to create the line for the [mainnetChainSpecRaw.json](https://github.com/3Dpass/3DP/blob/main/mainnetSpecRaw.json). For example: 
 
 ```
 "/ip4/35.137.229.112/tcp/30333/p2p/12D3KooWGwuWavkMFsTuN4dVKUbfuR3fBMqjGtdXVCbaMF3TvsVS",
