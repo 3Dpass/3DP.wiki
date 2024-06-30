@@ -1,5 +1,3 @@
-# Setting up Bootnode
-
 Bootnode is a regular node providing the a bunch of initial peers for newcomers to start off syncing with.
 The bootnode list is introduced by the network ChainSpec file the node is getting started with. The Ledger of Things [mainnetChainSpecRaw.json](https://github.com/3Dpass/3DP/blob/main/mainnetSpecRaw.json)
 
