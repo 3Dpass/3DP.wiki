@@ -49,6 +49,9 @@ Use you server `ipv4` address and the bootnode public key to create the line for
 ```
 "/ip4/35.137.229.112/tcp/30333/p2p/12D3KooWGwuWavkMFsTuN4dVKUbfuR3fBMqjGtdXVCbaMF3TvsVS",
 ```
+* `30333` - external port must be open and forwarded to the local server
+* `tcp` - protocol must be enabled
+* `ip4/35.137.229.112` - static `ipv4` address available from the Internet 
 
 Anyone can add your bootnode into the ChainSpec. So, feel free to share it with others. 
 
