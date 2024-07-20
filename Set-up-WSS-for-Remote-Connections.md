@@ -4,7 +4,7 @@ _Note: This should only be done for sync nodes. Never open websockets to your Va
 
 In this guide we'll be using Ubuntu 18.04 hosted on a \$10 DigitalOcean droplet. We'll assume you're using a similar OS, and that you have nginx installed (if not, run `sudo apt-get install nginx`).
 
-# Set up a node: 
+# Set up the Node: 
 
 The Node's default websocket connection: port 9944 on localhost. 
 Create a new server on your provider of choice or locally at home (preferred). 
