@@ -10,7 +10,7 @@ The Node's default websocket connection: port 9944 on localhost.
 Create a new server on your provider of choice or locally at home (preferred). 
 
 ## Build the Node:
-Follow  [these tips](https://3dpass.org/mainnet#simple_node) to build the Node or download the latest release. Make sure it is up to date with the network. 
+Follow  [these tips](https://3dpass.org/mainnet#simple_node) to build the Node or download the latest release, set up keys and get it running. Make sure it is up to date with the network. 
 
 ## Run the Node: 
 
