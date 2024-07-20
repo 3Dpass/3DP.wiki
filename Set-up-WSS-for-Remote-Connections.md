@@ -17,19 +17,19 @@ Follow  [these tips](https://3dpass.org/mainnet#simple_node) to build the Node o
 ```shell
 
 ./target/release/poscan-consensus \
-   --base-path ~/3dp-chain/ \
-   --chain mainnetSpecRaw.json 
-   --name "DigitalOcean 10 USD droplet ftw" \ 
-   --validator \
-   --telemetry-url "wss://submit.telemetry.3dpscan.io/submit 0" \
-   --author <your mining pub key> \
-   --threads 2 \
-   --no-mdns \
-   --unsafe-ws-external \
-   --unsafe-rpc-external \
-   --rpc-cors all \
-   --ws-port 9945 \
-   --rpc-port 9934 \
+ --base-path ~/3dp-chain/ \
+ --chain mainnetSpecRaw.json 
+ --name "DigitalOcean 10 USD droplet ftw" \ 
+ --validator \
+ --telemetry-url "wss://submit.telemetry.3dpscan.io/submit 0" \
+ --author <your mining pub key> \
+ --threads 2 \
+ --no-mdns \
+ --unsafe-ws-external \
+ --unsafe-rpc-external \
+ --rpc-cors all \
+ --ws-port 9945 \
+ --rpc-port 9934 \
 ```
 
 The `--rpc-cors` mode needs to be set to `all`, so that all external connections are allowed. You can also specify ports using these flags: `--ws-port 9945` and `--rpc-port 9934`
