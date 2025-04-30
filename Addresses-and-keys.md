@@ -64,9 +64,63 @@ LoT uses Schnorrkel/Ristretto x25519 ("sr25519") as its key derivation and signi
 The names Schnorrkel and Ristretto come from the two Rust libraries that implement this scheme, the [Schnorrkel](https://github.com/w3f/schnorrkel) library for Schnorrkel signatures and the [Ristretto](https://ristretto.group/ristretto.html) library that makes it possible to use cofactor-8 curves like Curve25519.
 
 ## Automated Scripts
-There are two [scripts](https://github.com/3Dpass/3DP?tab=readme-ov-file#set-up-your-keys) in place which allow to create and set up all keys at one command.
+There are two scripts in place which allow to create and set up all keys at one command:
+- [keygen.sh](https://github.com/3Dpass/3DP/blob/main/keygen.sh) 
+- [keygen_seed.sh](https://github.com/3Dpass/3DP/blob/main/keygen_seed.sh) 
+
+Follow the [instruction](https://github.com/3Dpass/3DP?tab=readme-ov-file#set-up-your-keys) to set the Node's keys automatically. 
 
 ## Cli Manual Commands
+### Node Keys Manual Set Up
+If leveraging the script doesn't fit, the manual procedure will be as follows:
+1. Generate your mining account (standard account, 'sr25519` type):
+```
+./target/release/poscan-consensus generate-mining-key --base-path ~/3dp-chain/ --chain mainnetSpecRaw.json
+```
+Output: 
+```
+Public key: 0xccc201f5b3e7036c5ea534096d75befbda68a9b285025csd7105bc4726f02f7e 
+Secret seed: fog olympic thrive recall allow page hood damage october curtain degrwe bubble 
+Address: d1GtBxnPwRZVez7VsQ9H7MskPn34H59RddrR9yXqhgDYsqC3t
+```
+2. Register your mining key in the keystore:
+```
+./target/release/poscan-consensus import-mining-key 'your secret seed phrase' --base-path ~/3dp-chain/ --chain mainnetSpecRaw.json
+                    
+```
+3. Derive the key (`ed25519` type) for GRANDPA finalizaton from your seed phrase (THE SEED PHRASE FROM YOUR MINING ACCOUNT MUST BE USED):
+```
+./target/release/poscan-consensus key inspect --scheme Ed25519 "your secret seed phrase from mining account previously generated"
+```
+Output: 
+```
+Secret phrase fog olympic thrive recall allow page hood damage october curtain degrwe bubble is account:
+   Network ID/Version: 71
+   Secret seed: 0x4934fa3a959af00a0caccf2be77d82f4cbf2154c3c7bebc021f2c1573f44fbb3 
+   Public key (hex): 0x23dad301fa6165b70bf538ca3be304ad418232c76814b38223c57d69bf2b28d1
+   Account ID: 0x23dad301fa6165b70bf538ca3be304ad418232c76814b38223c57d69bf2b28d1 
+   SS58 Address: d1HqrBYq9qsTbBb4tQtnt9sLgh9UsS7XJbgQgr5Cb4CxH2xAd
+```
+4. Insert the GRANDPA key into the keystore:
+```
+./target/release/poscan-consensus key insert --base-path ~/3dp-chain/ --chain mainnetSpecRaw.json --scheme Ed25519 --suri 0x4934fa3a959af00a0caccf2be77d82f4cbf2154c3c7bebc021f2c1573f44fbb3 --key-type gran
+```
+- `--suri` is the Secret seed `hex` from GRANDPA key (in the example above: 0x4934fa3a959af00a0caccf2be77d82f4cbf2154c3c7bebc021f2c1573f44fbb3)
+- `--key-type gran` - GRANDPA key prefix
+
+5. Insert the ImOnline key into the keystore:
+```
+./target/release/poscan-consensus key insert --scheme Sr25519 --base-path ~/3dp-chain/ --chain mainnetSpecRaw.json --key-type imon --suri 0x4934fa3a959af00a0caccf2be77d82f4cbf2154c3c7bebc021f2c1573f44fbb3
+```
+- `--suri` is the Secret seed `hex` from GRANDPA key (in the example above: 0x4934fa3a959af00a0caccf2be77d82f4cbf2154c3c7bebc021f2c1573f44fbb3)
+- `--key-type imon ` - ImOnline key prefix
+
+6. Make sure you have the whole bunch of keys (Mining key, GRANDPA key and ImOnline key) in the keystore:
+```
+ls ~/3dp-chain/chains/3dpass/keystore
+```
+Well done! Explore additional cli commands down below.  
+
 ### Generating Keys
 Use the `key generate` command to generate a random regular account and the key pair:
 ```
