@@ -1,15 +1,15 @@
 ## Miner 
 
-[Miner](https://github.com/3Dpass/3DP/blob/main/miner.js) is a stand alone random 3D model generator. 
+The [miner](https://github.com/3Dpass/3DP/blob/main/miner.js) is a stand alone random 3D model generator. 
 
-It uses the [miner-libs](https://github.com/3Dpass/3DP/tree/main/miner-libs) to generate random 3D models `rock.obj`. Once generated, it sends them to the Node at certain frequency referred to as the `interval`. 
+The miner generates random 3D models (`rock.obj`) with the [miner-libs](https://github.com/3Dpass/3DP/tree/main/miner-libs) and then uses the RPC [pushMiningObject](https://github.com/3Dpass/3DP/wiki/RPC-method-%22pushMiningObject%22) method to submit them to the Node at certain frequency referred to as the `interval`.
 
 - Key assumption on the Proof of Scan protocol is the miner can generate the objects way faster than the Node can handle. The Node is the [bottleneck](https://github.com/3Dpass/3DP/wiki/Proof-of-Scan:-PoW-component-(ASIC%E2%80%90resistant)). 
 - The second protocol assumption is the block production and picking up the nonce (mining) cannot be separated, due to the [proof of context](https://github.com/3Dpass/3DP/wiki/Proof-of-Scan:-PoW-component-(ASIC%E2%80%90resistant)#proof-of-context-rule) rule that requires the access to the actual blockchain db while engaged with mining. 
 
 ## Node
 
-[Node](https://github.com/3Dpass/3DP) is the main block constructor that receives 3D models coming from Miner and puts them on the queue. The only feedback it provides to the Miner is whether the queue is currently busy - `1` or not - `0`. 
+The [node](https://github.com/3Dpass/3DP) is the main block constructor that receives 3D models coming from Miner and adds them to a thread-safe queue for processing. The only feedback it provides to the Miner is whether the queue is currently busy - `1` or not - `0`. 
 
 - Node must be synced and running "on idle" for the mining process to get started.
 
