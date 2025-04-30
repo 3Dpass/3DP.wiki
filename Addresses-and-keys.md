@@ -6,7 +6,7 @@ Master account in The Ledger of Things (LoT) is defined by a mnemonic seed phras
 debris minor crater swear crane whale clever into now tone grid proud
 ```
 ### Private Key
-The private key represents a particular type of key derived for the seed phrase:  
+The private key represents a particular type of key derived from the seed phrase, and is referred to as `Secret Seed (hex)`:  
 ```
 0x9d7bf7c1ef42c97a5545adc8275347e16a7788e32b861aac45916660856aaf7e
 ```
