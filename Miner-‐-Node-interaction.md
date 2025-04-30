@@ -11,14 +11,16 @@ It uses the [miner-libs](https://github.com/3Dpass/3DP/tree/main/miner-libs) to 
 
 [Node](https://github.com/3Dpass/3DP) is the main block constructor that receives 3D models coming from Miner and puts them on the queue. The only feedback it provides to the Miner is whether the queue is currently busy - `1` or not - `0`. 
 
-Node must be synced and running "on idle" for the mining process to get started.
+- Node must be synced and running "on idle" for the mining process to get started.
 
 <img width="615" alt="node_on_idle" src="https://github.com/user-attachments/assets/a8bc0991-b949-46e7-b618-c3878c4acb03" />
+
+- The number of threads allocated for mining can be set up with the `--threads 32` parameter. However, the CPU performance is normally capped by the `RAM + SSD` bottleneck resulting in partial usage of CPU.
 
 ## The interval auto adjustment
 Once the Miner starts receiving the signal `1` indicating that the Node is currently busy and won't be able to handle new objects for a while, it adjusts the interval increasing it by 10%. If the Node comes back into operation signaling `0`, the Miner will react decreasing the interval by 10%. It will continue to regulate the frequency within the range of 100 - 10000 ms set up by default. 
 
-Depending on the Node performance, Miner's [parameters(https://github.com/3Dpass/3DP/blob/d56b6fb72a9913bd293c1d90b510803ab22b4107/miner.js#L18) could be adjusted to satisfy desired efficiency. 
+Depending on the Node performance, default [parameters](https://github.com/3Dpass/3DP/blob/d56b6fb72a9913bd293c1d90b510803ab22b4107/miner.js#L18) could be adjusted to satisfy desired efficiency. 
 
 Default settings: 
 
