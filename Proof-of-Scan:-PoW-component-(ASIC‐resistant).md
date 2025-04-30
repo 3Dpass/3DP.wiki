@@ -66,3 +66,11 @@ Depending on the `pre_hash` calculated, there is going to be a directed sequence
   - Volume is lower than 0.1 * bound_volume (see the figure down below)
 
 These checks are in place to ensure that 3D object’s surface is simply connected and has sufficient volume to impact on the center of inertia of mass.
+
+## Why "1 Node = 1 Vote"?
+
+The user object verification procedure, leveraged in the [3DPRC-2](https://github.com/3Dpass/whitepaper/blob/main/3DPRC-2.md) standard, is not considered trustworthy, unless the block production (both mining and block finalization aspects) are distributed enough to provide and safely deliver the asset copy protection service.
+
+On top of the distribution aspect every Node must be responsible for its judgements on the user assets authenticity as much as for every block on the blockchain itself (judgements go into the block header). And, therefore, it must be equipped with a logically identical copy of the recognition toolkit [p3d](https://github.com/3Dpass/p3d) being leveraged as part of the [consensus protocol](https://3dpass.org/features#scanproof) in relation to both new block construction/verification and the user objects [HASH ID](https://3dpass.org/features#recognition-hash-id) creation/verification components.
+
+Thus, neither of the Nodes has to share responsibility with less reliable entities connected to it like it happens in the classic mining pool situation (every Node must only construct blocks by itself thoughout the whole process). So, any classic mining pool running is limited by means of the Proof of Scan consensus logic.
