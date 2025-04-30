@@ -19,7 +19,7 @@ Incentive mechanism:
 Block finalizaton: 50% of total block rewards (the rest 50% goes to the block author)
 The user objects processing: 50% of the object verification fee (paid by user)
 
-GRANDPA (PoA) protocol is implemented in 3DPass as a number of traits, such as: 
+GRANDPA (PoA) protocol is implemented in The Ledger of Things Node as a number of traits, such as: 
 - [Validator set pallet](https://github.com/3Dpass/3DP/tree/main/pallets/validator-set) - to control the set of authorities, 
 - [Session pallet](https://github.com/paritytech/substrate/tree/master/frame/session) - to ensure the rotation in the set, 
 - [imOnline pallet](https://github.com/paritytech/substrate/tree/master/frame/im-online) - to check is everyone online in the set, 
