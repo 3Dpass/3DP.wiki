@@ -1,8 +1,14 @@
 ## Accounts
 
-Master account in 3DPass is defined by a mnemonic seed phrase which can be utilized for the construction of various types of keys. Whatever key type was used, there is always a possibility to validate the standard account by its public key. Standard account ID is a public key.
-
-3DPass allows for the creation and management of different types of crypto. There are `ed25519` (Edwards) and `sr25519` (schnorrkel) types supported. There are no differences in security between `ed25519` and `sr25519` for simple signatures. At the same time, `sr25519` makes implementing more complex protocols safer. In particular, `sr25519` comes with safer version of many protocols like HDKD common in the Bitcoin and Ethereum ecosystem. 
+Master account in 3DPass is defined by a mnemonic seed phrase which allows to derive various types of keys from. For example, it might look like this: 
+```
+debris minor crater swear crane whale clever into now tone grid proud
+```
+There is always a possibility to validate the standard account by its public key:
+```
+0x23dad301fa6165b70bf538ca3be304ad418232c76814b38223c57d69bf2b28d1     
+```
+3DPass allows for creating and managing of different types of crypto. There are `ed25519` (Edwards) and `sr25519` (schnorrkel) types supported. There is no difference in security between the `ed25519` and `sr25519` for simple signatures. At the same time, `sr25519` makes implementing more complex protocols safer. In particular, `sr25519` comes with safer version of many protocols like HDKD common in the Bitcoin and Ethereum ecosystem. 
 - Master account (mnemonic seed phrase like `fog olympic thrive recall allow page hood damage october curtain degree bubble`)
   - `sr25519` (schnorrkel) - standard accounts designed to control funds with
   - `ed25519` (Edwards) - GRANDPA finalization
@@ -16,11 +22,12 @@ Default SS58 Substrate address example:
 SS58 Address: 5CsiY8RKbWM2UN2rdjg8mKcoELWr366EAPMu6FQsWLFs373Q
 ```
 
-The `ss58Format:` is used to format addresses for 3DPass:
+The `ss58Format:` type is used to create specific addresses for 3DPass:
 - `ss58Format: 71` - mainnet
 - `ss58Format: 72` - testnet
  
-For example, to generate a mainnet account you'll need to specify both the type and the format like that `type: 'sr25519', ss58Format: 71`.
+For example, in order to derive a mainnet standard account it is required to specify these types: `type: 'sr25519', ss58Format: 71`.
+And these types are mandatory to derive the GRANDPA address: `type: 'ed25519', ss58Format: 71`.
 
 **3DPass mainnet standard account example:**
 ```
