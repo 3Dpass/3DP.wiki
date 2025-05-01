@@ -1,11 +1,15 @@
+## Key assumptions
+
+1. The first key assumption on the Proof of Scan [PoW component](https://github.com/3Dpass/3DP/wiki/Proof-of-Scan:-PoW-component-(ASIC%E2%80%90resistant)#pow-task-1-node--1-vote-asic-resistant) protocol is 3D object shape unique geometric characteristics are used for `nonce` – the output of Grid2d recognition algorithm implemented in the [pass3d](https://github.com/3Dpass/pass3d) tool as well as its WASM version [p3d](https://github.com/3Dpass/p3d). 
+2. The second assumption is the miner can generate the objects way much faster than the Node can handle. The Node is the [bottleneck](https://github.com/3Dpass/3DP/wiki/Proof-of-Scan:-PoW-component-(ASIC%E2%80%90resistant)).
+3. The third assumption is the block production and picking up `nonce` (mining) cannot be separated form each other, due to the [proof of context](https://github.com/3Dpass/3DP/wiki/Proof-of-Scan:-PoW-component-(ASIC%E2%80%90resistant)#proof-of-context-rule) rule that requires the access to the actual full blockchain data base while engaged with mining.
+4. The forth key assumption is the only the [straightforward direction](https://github.com/3Dpass/3DP/wiki/Proof-of-Scan:-PoW-component-(ASIC%E2%80%90resistant)#one-way-calculation) (`3D object -> pre_hash`) of picking `nonce` will have a chance to succeed. The reverse method of recovery 3D model out of the `pre_hash` is as `m^n` more difficult.  
+
 ## Miner 
 
 The [miner](https://github.com/3Dpass/3DP/blob/main/miner.js) is a stand alone random 3D model generator. 
 
 The miner generates random 3D models (`rock.obj`) with the [miner-libs](https://github.com/3Dpass/3DP/tree/main/miner-libs) and then uses the RPC [pushMiningObject](https://github.com/3Dpass/3DP/wiki/RPC-method-%22pushMiningObject%22) method to submit them to the Node at certain frequency referred to as the `interval`.
-
-- Key assumption on the Proof of Scan protocol is the miner can generate the objects way faster than the Node can handle. The Node is the [bottleneck](https://github.com/3Dpass/3DP/wiki/Proof-of-Scan:-PoW-component-(ASIC%E2%80%90resistant)). 
-- The second protocol assumption is the block production and picking up the nonce (mining) cannot be separated, due to the [proof of context](https://github.com/3Dpass/3DP/wiki/Proof-of-Scan:-PoW-component-(ASIC%E2%80%90resistant)#proof-of-context-rule) rule that requires the access to the actual blockchain db while engaged with mining. 
 
 ## Node
 
