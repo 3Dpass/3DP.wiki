@@ -3,7 +3,7 @@
 1. The first key assumption on the Proof of Scan [PoW component](https://github.com/3Dpass/3DP/wiki/Proof-of-Scan:-PoW-component-(ASIC%E2%80%90resistant)#pow-task-1-node--1-vote-asic-resistant) protocol is 3D object shape unique geometric characteristics are used for `nonce` – the output of Grid2d recognition algorithm implemented in the [pass3d](https://github.com/3Dpass/pass3d) tool as well as its WASM version [p3d](https://github.com/3Dpass/p3d). 
 2. The second assumption is the miner can generate the objects way much faster than the Node can handle. The Node is the [bottleneck](https://github.com/3Dpass/3DP/wiki/Proof-of-Scan:-PoW-component-(ASIC%E2%80%90resistant)).
 3. The third assumption is the block production and picking up `nonce` (mining) cannot be separated form each other, due to the [proof of context](https://github.com/3Dpass/3DP/wiki/Proof-of-Scan:-PoW-component-(ASIC%E2%80%90resistant)#proof-of-context-rule) rule that requires the access to the actual full blockchain data base while engaged with mining.
-4. The forth key assumption is the only the [straightforward direction](https://github.com/3Dpass/3DP/wiki/Proof-of-Scan:-PoW-component-(ASIC%E2%80%90resistant)#one-way-calculation) (`3D object -> pre_hash`) of picking `nonce` will have a chance to succeed. The reverse method of recovery 3D model out of the `pre_hash` is as `m^n` more difficult.  
+4. The forth key assumption is that only the [straightforward direction](https://github.com/3Dpass/3DP/wiki/Proof-of-Scan:-PoW-component-(ASIC%E2%80%90resistant)#one-way-calculation) (`3D object -> pre_hash`) of picking `nonce` will have a chance to succeed. The reverse method of recovery 3D model out of the `pre_hash` is as `m^n` more difficult.  
 
 ## Miner 
 
@@ -42,8 +42,4 @@ const ADJUSTMENT_PERCENT = 10;
 Output: 
 
 <img width="312" alt="miner_adjustments" src="https://github.com/user-attachments/assets/9fded5db-f751-41a4-af52-1ae879bc84e5" />
-
-
-
-
 
