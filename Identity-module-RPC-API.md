@@ -2,6 +2,8 @@
 
 This document describes all the RPC API methods to interact with the `identity` module. It covers both storage queries and extrinsics (transactions), including their interfaces and example responses.
 
+[Polkadot.js](https://polkadot.js.org/docs/api/) api is used for the Ledger of Things [Node](https://github.com/3Dpass/3DP) interaction. 
+
 ---
 
 ## Queries (Storage)
