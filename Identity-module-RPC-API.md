@@ -56,8 +56,8 @@ This document describes all the RPC API methods to interact with the `identity` 
 - **Example Response:**
   ```json
   [
-    ["5F3sa2TJ...", { "info": { "display": { "Raw": "Alice" } }, "judgements": [] }],
-    ["5DAAnrj7...", { "info": { "display": { "Raw": "Bob" } }, "judgements": [] }]
+    ["d1F3sa2T...", { "info": { "display": { "Raw": "Alice" } }, "judgements": [] }],
+    ["d1AAnrj7...", { "info": { "display": { "Raw": "Bob" } }, "judgements": [] }]
   ]
   ```
 
@@ -89,7 +89,7 @@ This document describes all the RPC API methods to interact with the `identity` 
   ```json
   [
     {
-      "account": "5F3sa2TJ...",
+      "account": "d13sa2TJ...",
       "fee": "1000000000000",
       "fields": [0, 1],
       "info": { "display": { "Raw": "Registrar 1" } },
@@ -97,7 +97,7 @@ This document describes all the RPC API methods to interact with the `identity` 
       "regIndex": 0
     },
     {
-      "account": "5DAAnrj7...",
+      "account": "d1AAnrj7...",
       "fee": "2000000000000",
       "fields": [0],
       "info": { "display": { "Raw": "Registrar 2" } },
@@ -166,7 +166,7 @@ This document describes all the RPC API methods to interact with the `identity` 
   ```
 - **Example:**
   ```js
-  api.tx.identity.provideJudgement(0, "5F3sa2TJ...", "Reasonable")
+  api.tx.identity.provideJudgement(0, "d13sa2TJ...", "Reasonable")
   ```
 
 ### 4. `api.tx.identity.cancelRequest(registrarIndex)`
