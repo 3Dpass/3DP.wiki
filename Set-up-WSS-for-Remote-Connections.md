@@ -21,7 +21,7 @@ Follow  [these tips](https://3dpass.org/mainnet#simple_node) to build the Node o
  --chain mainnetSpecRaw.json 
  --name "DigitalOcean 10 USD droplet ftw" \ 
  --validator \
- --telemetry-url "wss://submit.telemetry.3dpscan.io/submit 0" \
+ --telemetry-url "wss://submit.3dpass.network/submit 0" \
  --author <your mining pub key> \
  --threads 2 \
  --no-mdns \
