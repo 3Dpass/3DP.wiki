@@ -10,7 +10,7 @@ The Node's default websocket connection: port 9944 on localhost.
 Create a new server on your provider of choice or locally at home (preferred). 
 
 ## Build the Node:
-Follow  [these tips](https://3dpass.org/mainnet#simple_node) to build the Node or download the latest release, set up keys and get it running. Make sure it is up to date with the network. 
+Follow  [these tips](https://3dpass.org/mainnet#linux-mac-simple_node) to either build the Node or download the latest release, set up keys and get it running. Make sure it is up to date with the network before getting round to the next steps. 
 
 ## Run the Node: 
 
@@ -31,8 +31,25 @@ Follow  [these tips](https://3dpass.org/mainnet#simple_node) to build the Node o
  --ws-port 9945 \
  --rpc-port 9934 \
 ```
+RPC provider parameters:
 
-The `--rpc-cors` mode needs to be set to `all`, so that all external connections are allowed. You can also specify ports using these flags: `--ws-port 9945` and `--rpc-port 9934`
+- `--rpc-cors all` - the `--rpc-cors` mode needs to be set to `all`, so that all external connections are allowed. 
+- `--ws-port 9944` - WS/WSS internal port, so the provider is available at `ws://localhost:9944`
+- `--rpc-port 9934` - HTTP/HTTPS internal port, so that the provider is available at `http://localhost:9934`
+
+The next steps will be: 
+A. setting up SSL for secure connections; 
+B. Setting up Nginx to redirect external connections to either `wss://localhost:9944` or `https://localhost:9934. 
+
+For example: 
+Your server Ipv4: 82.196.8.192
+
+WSS RPC API endpoint:
+wss://82.196.8.192 -> `ws://localhost:9944`
+
+HTTPS RPC API endpoint:
+https://82.196.8.192 -> `https://localhost:9944`
+
 
 # Set up a certificate
 
