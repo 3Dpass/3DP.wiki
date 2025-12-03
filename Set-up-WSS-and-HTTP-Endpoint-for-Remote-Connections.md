@@ -129,10 +129,9 @@ Every websocket connection bootstraps itself with `https` first, so to allow the
 # Connecting to the Node
 
 WSS:
-Follow [these](https://3dpass.org/mainnet#3dpass-wallet) instructions to connect 3dpass wallet through `wss://MY_IP` or `wss://MY_DOMAIN.COM`
-
+- Follow [these](https://3dpass.org/mainnet#3dpass-wallet) instructions to connect 3dpass wallet through `wss://MY_IP` or `wss://MY_DOMAIN.COM`
 HTTPS:  
-Use [these](https://3dpass.org/mainnet#metamask) steps to connect Metamask over `https://MY_IP` or `https://MY_DOMAIN.COM`
+- Use [these](https://3dpass.org/mainnet#metamask) steps to connect Metamask over `https://MY_IP` or `https://MY_DOMAIN.COM`
 
 
 
