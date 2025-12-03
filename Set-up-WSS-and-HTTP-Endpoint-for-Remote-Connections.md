@@ -45,7 +45,7 @@ For example:
 Your server `Ipv4: 82.196.8.192`
 
 - WSS RPC API endpoint:
-`wss://82.196.8.192` -> `ws://localhost:9944`
+`wss://82.196.8.192` -> `wss://localhost:9944`
 - HTTPS RPC API endpoint:
 `https://82.196.8.192` -> `https://localhost:9944`
 
