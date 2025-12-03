@@ -39,26 +39,26 @@ RPC provider parameters:
 
 The next steps will be: 
 A. setting up SSL for secure connections; 
-B. Setting up Nginx to redirect external connections to either `wss://localhost:9944` or `https://localhost:9934. 
+B. Setting up Nginx to redirect external connections to either `wss://localhost:9944` or `https://localhost:9934`. 
 
 For example: 
-Your server Ipv4: 82.196.8.192
+Your server `Ipv4: 82.196.8.192`
 
 WSS RPC API endpoint:
-wss://82.196.8.192 -> `ws://localhost:9944`
+`wss://82.196.8.192` -> `ws://localhost:9944`
 
 HTTPS RPC API endpoint:
-https://82.196.8.192 -> `https://localhost:9944`
+`https://82.196.8.192` -> `https://localhost:9944`
 
 
 # Set up a certificate
 
-To get WSS (secure websocket), you need an SSL certificate. There are two possible approaches.
+It is required to set up an SSL certificate for WSS (secure websocket), and there are two possible approaches to do so, such as:
 
 ## Domain and Certbot
 The first approach is getting a dedicated domain, redirecting its nameservers to your IP address, setting up an Nginx server for that domain, and finally [following LetsEncrypt instructions](https://certbot.eff.org/instructions?ws=nginx&os=ubuntubionic) for Nginx setup.
 
-This will auto-generate an SSL certificate and include it in your Nginx configuration. This will let you connect your UI to a URL like mynode.mydomain.com rather than 82.196.8.192:9944, which is arguably more user friendly.
+This will auto-generate an SSL certificate and include it in your Nginx configuration. This will let you connect your UI to a URL like mynode.mydomain.com rather than 82.196.8.192, which is arguably more user friendly.
 
 This is simple to do on cloud hosting providers or if you have a static IP, but harder to pull off when running things from your home server.
 
