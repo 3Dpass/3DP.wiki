@@ -37,17 +37,16 @@ RPC provider parameters:
 - `--ws-port 9944` - WS/WSS internal port, so the provider is available at `ws://localhost:9944`
 - `--rpc-port 9934` - HTTP/HTTPS internal port, so that the provider is available at `http://localhost:9934`
 
-The next steps will be: 
-A. setting up SSL for secure connections; 
-B. Setting up Nginx to redirect external connections to either `wss://localhost:9944` or `https://localhost:9934`. 
+The next required steps are: 
+- A. setting up SSL for secure connections; 
+- B. Setting up Nginx to redirect external connections to either `wss://localhost:9944` or `https://localhost:9934`. 
 
 For example: 
 Your server `Ipv4: 82.196.8.192`
 
-WSS RPC API endpoint:
+- WSS RPC API endpoint:
 `wss://82.196.8.192` -> `ws://localhost:9944`
-
-HTTPS RPC API endpoint:
+- HTTPS RPC API endpoint:
 `https://82.196.8.192` -> `https://localhost:9944`
 
 
@@ -127,6 +126,13 @@ If you used the self-signed certificate approach, modern browsers will not let y
 
 Every websocket connection bootstraps itself with `https` first, so to allow the certificate, visit the IP of your machine in the browser prefixed with `https`, like so: `https://MY_IP`. This should produce a "Not private" warning which you can skip by going to "Advanced" and the clicking on "Proceed to Site". You have now whitelisted this IP and its self-signed certificate for connecting.
 
-# Connecting to the node
-In order to test your brandnew websocket open the [wallet](https://wallet.3dpass.org/) and put in the Settings `wss://MY_IP:PORT`. You can also delegate a domain name and use it like this `wss://MY_DOMAIN.COM`
+# Connecting to the Node
+
+WSS:
+Follow [these](https://3dpass.org/mainnet#3dpass-wallet) instructions to connect 3dpass wallet through `wss://MY_IP` or `wss://MY_DOMAIN.COM`
+
+HTTPS:  
+Use [these](https://3dpass.org/mainnet#metamask) steps to connect Metamask over `https://MY_IP` or `https://MY_DOMAIN.COM`
+
+
 
